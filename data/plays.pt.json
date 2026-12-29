@@ -32,9 +32,9 @@
    "O esforço torna-se visível"
   ],
   [
-   "A cabana de descanso",
-   "Jogos relaxantes e uma entrada de companhia sempre presente",
-   "Um lugar para te esconderes quando estás cansado"
+   "Cansado? Esconda-se na cabana para jogar",
+   "Uma cabana de descanso permanente com minijogos e companhia calma; cansou, abra e esconda-se um pouco",
+   "O descanso ganha endereço fixo"
   ],
   [
    "Lista de receitas",
@@ -132,9 +132,9 @@
    "Aprender o princípio a ver a animação"
   ],
   [
-   "Biblioteca de casos de IA",
-   "Casos ordenados por data em colunas, filtráveis por categoria, com nomeações de patrulha",
-   "A inspiração tem armazém"
+   "Limpeza como jogo",
+   "Espaços demais? Rodada de limpeza: varra como robô, una duplicados, afunde dormentes, feche o inútil",
+   "A faxina vira fase de jogo"
   ],
   [
    "Guia visual tudo numa imagem",
@@ -152,14 +152,14 @@
    "O prompt vira formulário, não redação"
   ],
   [
-   "Biblioteca de cartões destilados",
-   "Ao fechar um ciclo produz-se só 0–1 cartão de experiência estruturado para guardar",
-   "Terminar e destilar na hora"
+   "Ao terminar, um cartão pequeno",
+   "Ao acabar algo grande, nada de resumo longo: um cartão com quando usar, como, o que evitar e como saber que deu certo",
+   "A experiência vira cartão à mão"
   ],
   [
-   "Boletim matinal RSS sem ruído",
-   "Sem pontos vermelhos de não lido; os candidatos que escolhes entre dois formam o boletim e ficam guardados",
-   "Subscrever sem gerar ansiedade"
+   "Jornal da manhã sem pontos vermelhos",
+   "Assinaturas se organizam à noite num jornal: sem contadores nem pontos vermelhos; fica só o que você aprova",
+   "A informação vem até você"
   ],
   [
    "Notas de aprofundamento",
@@ -182,9 +182,9 @@
    "O poder de veto fica nas mãos da pessoa"
   ],
   [
-   "Decisão ancorada em evidência",
-   "Condições de ativação quantificadas + contraevidência + plano de reserva, sem listar prós e contras",
-   "Uma decisão que dá para verificar"
+   "Combinar antes o que muda sua ideia",
+   "Antes de decidir escreva: que número muda sua ideia, o que prova erro, qual a saída",
+   "Decidir é promessa feita antes"
   ],
   [
    "Escolher 3 em 100",
@@ -207,14 +207,14 @@
    "O estado vazio também é produto acabado"
   ],
   [
-   "Limite de fluxo e congelação de ideias",
-   "Teto fixo de projetos em curso; ideias novas entram primeiro na zona de congelação à espera de revisão",
-   "Evita que abrir projetos saia do controlo"
+   "Ideias novas dormem sete dias na geladeira",
+   "Ideia nova não começa já: uma frase na geladeira e em sete dias olhar de novo. No máximo três coisas ao mesmo tempo",
+   "Esfrie a inspiração; entusiasmo vencido se elimina"
   ],
   [
-   "Postos de escritório virtual",
-   "Cada espaço tem o seu posto; ocupado ou livre exprime-se por cor e postura",
-   "Num olhar sabes quem está a trabalhar"
+   "Escritório na praia: vê-se quem trabalha",
+   "Cada espaço tem lugar na praia: ocupados sob guarda-sol, livres ao sol, o líder distribui na frente",
+   "O escritório muda para o mar; status sem relatório"
   ],
   [
    "Líder de equipa que distribui tarefas",
@@ -272,14 +272,14 @@
    "As relações entendem-se num olhar"
   ],
   [
-   "Recriar uma app clássica",
-   "Refazer dentro de um espaço a ideia de uma app antiga de que gostas",
-   "Usar o espaço como app"
+   "Um espaço como miniapp",
+   "Sua ferramentinha favorita não precisa instalar: refaça dentro de um espaço, abrir, tocar, anotar, brincar",
+   "Espaço não é só página, é app de bolso"
   ],
   [
-   "Livro mágico em 3D",
-   "Só código: dobradiça que se levanta, janela recortada em contraluz e páginas que curvam ao virar",
-   "A página web vira artesanato"
+   "Abra um livro mágico que se levanta",
+   "Ao abrir, castelos e janelas de estrelas se levantam sozinhos, luz pelos recortes, páginas dobrando como papel",
+   "Uma página web pode ser artesanato"
   ],
   [
    "Uma metáfora explica tudo",
@@ -287,14 +287,14 @@
    "O complexo ganha imagem"
   ],
   [
-   "Teatro de personagens animado com código",
-   "Arte fixa mais variantes de boca e piscada, animado com código de linha do tempo: cortes, zooms, letras de quadrinhos, cada quadro controlado",
-   "O movimento vem do ritmo da edição, não da sorte"
+   "Um retrato encena um teatrinho",
+   "Um retrato parado com piscadas, bocas, cortes, zooms e palavras de quadrinhos no ritmo",
+   "Movimento vem da edição, não da sorte"
   ],
   [
-   "Sincronização a três bandas",
-   "Espaço, quadro e notas sincronizam cartão a cartão; apagar não se propaga sozinho",
-   "Mudas num sítio e está em vários"
+   "Três fontes se complementam: escreve uma vez, está em três",
+   "Brincar no espaço, fila no quadro, assentar como cartões nas notas; tudo pela mesma ficha, apagar um não apaga os outros",
+   "Cada lugar faz o seu e cobre os outros"
   ],
   [
    "O coco é o botão de atualizar",
@@ -302,19 +302,19 @@
    "O elemento encena o próprio estado"
   ],
   [
-   "Centro de consumo",
-   "Análise automática com dados reais de utilização que aponta a principal fonte de gasto",
-   "O gasto vê-se"
+   "A cota como ampulheta",
+   "O uso não são números frios, é uma ampulheta: quanta areia caiu e que lado vaza mais",
+   "O gasto ganha forma"
   ],
   [
-   "Verificação de vazio em três estados",
-   "Numa leitura vazia, veja primeiro a forma bruta e um controle positivo; conclua presente, ausente confirmado ou não verificado, sem avançar a marca se não verificou",
-   "Nunca reporte falha de análise como «não encontrado»"
+   "Não encontrado também tem três tipos",
+   "Separar: realmente não está, ainda não conferiu, olhou no lugar errado",
+   "Vazio não significa ausente"
   ],
   [
-   "Contexto de erro em três partes",
-   "Ação desencadeante, último sinal saudável antes da falha e cabeça e cauda do erro completo, mais impressão da versão e o já descartado",
-   "A falha encolhe para entre dois passos"
+   "Quebrou, guarde três fotos",
+   "Não adivinhe do zero: três fotos, o que acabou de fazer, a última tela normal, cabeça e cauda do erro",
+   "Consertar como ver a câmera do carro"
   ],
   [
    "Sublinhado e anotações",

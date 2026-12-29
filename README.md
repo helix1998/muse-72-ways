@@ -4,6 +4,14 @@
 
 [简体中文](README.zh.md) · [English](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [ไทย](README.th.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [Español](README.es.md) · [Português](README.pt.md)
 
+Creativity lives in details: an avatar that changes clothes every day, a coconut that is the refresh button, a flower that means praise, a drink that is the message board — nobody expected it, until the aha moment.
+
+Inside: a pop-up magic book, a beach office, one standing portrait acting a tiny theatre, cleanup turned into a game, a space used like a mini-app. Many angles: daily life, learning, deciding, seeing the world, cheering yourself up.
+
+Imagination, not rigidity. Wild and free, not anxious. Unhurried, renaissance, a warm beach.
+
+Open the gate of everyone imagination.
+
 **Unofficial community playbook.** 72 copy-ready Muse space ideas: life OS, daily series, learning labs, knowledge curation, decision governance, multi-agent teams, visual worlds, automation, and creative experiments. Each play ships with a mechanism, why it is fun, and a prompt skeleton you can paste to your own Muse. Creativity lives in details: an avatar that changes clothes daily, a coconut that is the refresh button, a flower that means praise, a drink that is the message board — small aha moments nobody expected, until they see it.
 
 **Keywords:** Muse, Muse spaces, Muse玩法, Muse空間, personal AI agent, AI agent spaces, prompt templates, AI productivity, second brain, life OS, agent workflows, multi-agent, AI companion, creative coding, 個人AI, AIエージェント, 개인 AI, AI ส่วนตัว, личный ИИ, ذكاء اصطناعي شخصي, IA personal, IA pessoal
@@ -49,13 +57,13 @@ Build me a Muse space: “Status symbol first”. Mechanism: Every report opens 
 Build me a Muse space: “Check-Ins from Every Space”. Mechanism: One-tap check-ins in each space, gathered into a weekly table with gap analysis. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 05. Rest Cabin
-- **Relaxing mini-games and an always-there companion doorway**
-- A place to hide when tired
+### 05. Tired? Hide in the hut for a game
+- **A permanent rest hut with mini-games and calm company; when tired, no deciding where to go — just open and hide a while**
+- Rest gets a fixed address
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Rest Cabin”. Mechanism: Relaxing mini-games and an always-there companion doorway. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Tired? Hide in the hut for a game”. Mechanism: A permanent rest hut with mini-games and calm company; when tired, no deciding where to go — just open and hide a while. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 06. Recipe Collection
@@ -235,13 +243,13 @@ Build me a Muse space: “Mechanism Evolution Animation”. Mechanism: Abstract 
 
 ## 4. Collecting, Curation & Knowledge Assets
 
-### 25. AI Case Library
-- **Cases split by date, filterable by category, nominated by patrols**
-- A warehouse for inspiration
+### 25. Cleanup as a game
+- **Too many spaces? Start a cleanup round: sweep like a robot vacuum, merge duplicates, sink sleepers, close the useless — each cleared lights one tile**
+- Spring cleaning becomes a level, not a burden
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “AI Case Library”. Mechanism: Cases split by date, filterable by category, nominated by patrols. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Cleanup as a game”. Mechanism: Too many spaces? Start a cleanup round: sweep like a robot vacuum, merge duplicates, sink sleepers, close the useless — each cleared lights one tile. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 26. One-Image Poster Gallery
@@ -271,22 +279,22 @@ Build me a Muse space: “The one unclosed tab”. Mechanism: Keep exactly one u
 Build me a Muse space: “Fill-in-the-blank prompts”. Mechanism: Save good prompts as blanks: fixed skeleton, empty variables, one tap to copy and two fields to fill instead of rewriting the whole thing. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 29. Distilled Card Library
-- **After closing a loop, only 0–1 structured experience cards get filed**
-- Refine as soon as you finish
+### 29. Finish, keep one small card
+- **When something big ends, no long summary — one small card: when to use it, how, what to avoid, how to know it worked. No lesson, no card**
+- Experience becomes a card you can draw anytime
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Distilled Card Library”. Mechanism: After closing a loop, only 0–1 structured experience cards get filed. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Finish, keep one small card”. Mechanism: When something big ends, no long summary — one small card: when to use it, how, what to avoid, how to know it worked. No lesson, no card. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 30. RSS De-Noised Morning Brief
-- **No unread badges; candidates pass a two-way choice into a morning brief that settles into storage**
-- Subscriptions stop manufacturing anxiety
+### 30. Morning paper, no red dots
+- **Subscriptions sort themselves overnight into a morning paper: no unread counts, no red dots nagging; only what you nod at gets kept**
+- Information comes to you, you do not chase it
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “RSS De-Noised Morning Brief”. Mechanism: No unread badges; candidates pass a two-way choice into a morning brief that settles into storage. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Morning paper, no red dots”. Mechanism: Subscriptions sort themselves overnight into a morning paper: no unread counts, no red dots nagging; only what you nod at gets kept. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 31. Deep-Study Notes
@@ -327,13 +335,13 @@ Build me a Muse space: “Rules & Red Lines Space”. Mechanism: One main rule, 
 Build me a Muse space: “Two-Choice Veto Power”. Mechanism: Candidates get only two equal-weight buttons: collect / never show again. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 35. Evidence-Anchored Decisions
-- **Quantified triggers, counter-evidence, and a fallback plan — no pros-and-cons laundry list**
-- Decisions you can test
+### 35. Agree in advance what changes your mind
+- **Before deciding, write: what number would change my mind, what evidence proves me wrong, what is my fallback. No vague pros and cons**
+- A decision is a promise made in advance
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Evidence-Anchored Decisions”. Mechanism: Quantified triggers, counter-evidence, and a fallback plan — no pros-and-cons laundry list. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Agree in advance what changes your mind”. Mechanism: Before deciding, write: what number would change my mind, what evidence proves me wrong, what is my fallback. No vague pros and cons. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 36. Top 3 of 100
@@ -372,24 +380,24 @@ Build me a Muse space: “One-line delivery prediction”. Mechanism: Before del
 Build me a Muse space: “Calm-Budget Home Screen”. Mechanism: One big line up top, at most 3 to-do cards, everything else folded. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 40. WIP Limit & Idea Freezer
-- **A fixed cap on parallel projects; new ideas enter the freezer to await review**
-- No more runaway side quests
+### 40. New ideas sleep in the fridge seven days
+- **A new idea does not start at once: one sentence into the fridge, look again in seven days. At most three things cooking at once**
+- Chill inspiration; expired enthusiasm eliminates itself
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “WIP Limit & Idea Freezer”. Mechanism: A fixed cap on parallel projects; new ideas enter the freezer to await review. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “New ideas sleep in the fridge seven days”. Mechanism: A new idea does not start at once: one sentence into the fridge, look again in seven days. At most three things cooking at once. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ## 6. Multi-Agent & Space Ecosystem
 
-### 41. Virtual Office Desks
-- **One desk per space, busy/idle shown by color and posture**
-- One glance tells who's working
+### 41. Beach office: see who is working
+- **Every space gets a beach workstation: busy ones work under umbrellas, idle ones sunbathe, the leader dispatches up front, the rest fold away**
+- The office moves to the seaside; status needs no report
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Virtual Office Desks”. Mechanism: One desk per space, busy/idle shown by color and posture. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Beach office: see who is working”. Mechanism: Every space gets a beach workstation: busy ones work under umbrellas, idle ones sunbathe, the leader dispatches up front, the rest fold away. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 42. Squad Leader Dispatch
@@ -493,22 +501,22 @@ Build me a Muse space: “Capability Archipelago Map”. Mechanism: Capabilities
 Build me a Muse space: “Solar-System Mind Map”. Mechanism: The person at the center, tools orbiting like planets. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 53. Recreate a Classic App
-- **Rebuild a beloved old app's idea inside a space**
-- Using a space as an app
+### 53. A space as a mini-app
+- **A favourite little tool needs no new install: rebuild it inside a space — open, tap, record, play, light as a mini-app**
+- A space is not just a page, it is a pocket app
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Recreate a Classic App”. Mechanism: Rebuild a beloved old app's idea inside a space. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “A space as a mini-app”. Mechanism: A favourite little tool needs no new install: rebuild it inside a space — open, tap, record, play, light as a mini-app. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 54. 3D Pop-Up Magic Book
-- **Pure-code hinged pop-ups, cut-out windows with backlight, curved page turns**
-- A web page becomes a craft object
+### 54. Open a pop-up magic book
+- **Pages open and castles and star windows stand up by themselves, light through cut-outs, pages bending like paper**
+- A web page can be a craft object
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “3D Pop-Up Magic Book”. Mechanism: Pure-code hinged pop-ups, cut-out windows with backlight, curved page turns. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Open a pop-up magic book”. Mechanism: Pages open and castles and star windows stand up by themselves, light through cut-outs, pages bending like paper. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 55. One Metaphor Explains Everything
@@ -520,24 +528,24 @@ Build me a Muse space: “3D Pop-Up Magic Book”. Mechanism: Pure-code hinged p
 Build me a Muse space: “One Metaphor Explains Everything”. Mechanism: A single scene metaphor clarifies all kinds of abstract concepts. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 56. Code-animated character theatre
-- **Still character art plus mouth and blink variants, animated with timeline code: cuts, zooms, comic lettering, every frame controllable**
-- Motion comes from editing rhythm, not gacha pulls
+### 56. One portrait acts a tiny theatre
+- **One still portrait with blinks, mouth shapes, cuts, zooms and comic words arranged by rhythm — motion without gacha luck**
+- Motion comes from editing, not luck
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Code-animated character theatre”. Mechanism: Still character art plus mouth and blink variants, animated with timeline code: cuts, zooms, comic lettering, every frame controllable. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “One portrait acts a tiny theatre”. Mechanism: One still portrait with blinks, mouth shapes, cuts, zooms and comic words arranged by rhythm — motion without gacha luck. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ## 8. Tool Efficiency & External Connections
 
-### 57. Three-Way Sync
-- **Space, board, and notes sync card by card; deletions never auto-propagate**
-- Edit in one place, present in many
+### 57. Three sources complement: write once, present in three
+- **Play in the space, queue on the board, settle into notes as cards; all three align on the same card, deleting one never secretly deletes the others**
+- Each place does what it is good at, covering the others
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Three-Way Sync”. Mechanism: Space, board, and notes sync card by card; deletions never auto-propagate. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Three sources complement: write once, present in three”. Mechanism: Play in the space, queue on the board, settle into notes as cards; all three align on the same card, deleting one never secretly deletes the others. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 58. The coconut is the refresh button
@@ -549,31 +557,31 @@ Build me a Muse space: “Three-Way Sync”. Mechanism: Space, board, and notes 
 Build me a Muse space: “The coconut is the refresh button”. Mechanism: Spaces that sync wear a coconut in the top bar: tap to update, it spins while working and stops when done — no success popup. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 59. Consumption Center
-- **Real usage data auto-analyzed, main consumption sources pointed out**
-- Spending becomes visible
+### 59. Quota as an hourglass
+- **Usage is not cold numbers but an hourglass: how much sand fell, which end leaks fastest — one glance says save or splurge**
+- Spending gets a shape
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Consumption Center”. Mechanism: Real usage data auto-analyzed, main consumption sources pointed out. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Quota as an hourglass”. Mechanism: Usage is not cold numbers but an hourglass: how much sand fell, which end leaks fastest — one glance says save or splurge. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 60. Empty-result three-state check
-- **On an empty read, inspect the raw shape and a positive control first; conclude present, confirmed absent, or not-checked — never advance the watermark on not-checked**
-- Never report a parsing failure as “not found”
+### 60. Not found comes in three kinds
+- **Separate not-found into really absent, not yet checked, and looked in the wrong place. Unchecked never counts as absent**
+- Empty does not mean absent
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Empty-result three-state check”. Mechanism: On an empty read, inspect the raw shape and a positive control first; conclude present, confirmed absent, or not-checked — never advance the watermark on not-checked. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Not found comes in three kinds”. Mechanism: Separate not-found into really absent, not yet checked, and looked in the wrong place. Unchecked never counts as absent. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 61. Three-part error context
-- **Trigger action, last healthy signal before failure, and head-and-tail of the full error, plus version fingerprint and what is already ruled out**
-- The fault shrinks to between two steps
+### 61. When it breaks, keep three photos
+- **Do not guess from scratch: keep three photos — what you just did, the last normal screen, the head and tail of the error**
+- Debugging like a dashcam replay
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Three-part error context”. Mechanism: Trigger action, last healthy signal before failure, and head-and-tail of the full error, plus version fingerprint and what is already ruled out. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “When it breaks, keep three photos”. Mechanism: Do not guess from scratch: keep three photos — what you just did, the last normal screen, the head and tail of the error. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 62. Highlight & Annotate

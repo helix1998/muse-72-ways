@@ -32,9 +32,9 @@
    "Effort becomes visible"
   ],
   [
-   "Rest Cabin",
-   "Relaxing mini-games and an always-there companion doorway",
-   "A place to hide when tired"
+   "Tired? Hide in the hut for a game",
+   "A permanent rest hut with mini-games and calm company; when tired, no deciding where to go — just open and hide a while",
+   "Rest gets a fixed address"
   ],
   [
    "Recipe Collection",
@@ -132,9 +132,9 @@
    "Learn principles by watching"
   ],
   [
-   "AI Case Library",
-   "Cases split by date, filterable by category, nominated by patrols",
-   "A warehouse for inspiration"
+   "Cleanup as a game",
+   "Too many spaces? Start a cleanup round: sweep like a robot vacuum, merge duplicates, sink sleepers, close the useless — each cleared lights one tile",
+   "Spring cleaning becomes a level, not a burden"
   ],
   [
    "One-Image Poster Gallery",
@@ -152,14 +152,14 @@
    "A prompt becomes a form, not an essay"
   ],
   [
-   "Distilled Card Library",
-   "After closing a loop, only 0–1 structured experience cards get filed",
-   "Refine as soon as you finish"
+   "Finish, keep one small card",
+   "When something big ends, no long summary — one small card: when to use it, how, what to avoid, how to know it worked. No lesson, no card",
+   "Experience becomes a card you can draw anytime"
   ],
   [
-   "RSS De-Noised Morning Brief",
-   "No unread badges; candidates pass a two-way choice into a morning brief that settles into storage",
-   "Subscriptions stop manufacturing anxiety"
+   "Morning paper, no red dots",
+   "Subscriptions sort themselves overnight into a morning paper: no unread counts, no red dots nagging; only what you nod at gets kept",
+   "Information comes to you, you do not chase it"
   ],
   [
    "Deep-Study Notes",
@@ -182,9 +182,9 @@
    "The veto stays in human hands"
   ],
   [
-   "Evidence-Anchored Decisions",
-   "Quantified triggers, counter-evidence, and a fallback plan — no pros-and-cons laundry list",
-   "Decisions you can test"
+   "Agree in advance what changes your mind",
+   "Before deciding, write: what number would change my mind, what evidence proves me wrong, what is my fallback. No vague pros and cons",
+   "A decision is a promise made in advance"
   ],
   [
    "Top 3 of 100",
@@ -207,14 +207,14 @@
    "An empty state is also a finished product"
   ],
   [
-   "WIP Limit & Idea Freezer",
-   "A fixed cap on parallel projects; new ideas enter the freezer to await review",
-   "No more runaway side quests"
+   "New ideas sleep in the fridge seven days",
+   "A new idea does not start at once: one sentence into the fridge, look again in seven days. At most three things cooking at once",
+   "Chill inspiration; expired enthusiasm eliminates itself"
   ],
   [
-   "Virtual Office Desks",
-   "One desk per space, busy/idle shown by color and posture",
-   "One glance tells who's working"
+   "Beach office: see who is working",
+   "Every space gets a beach workstation: busy ones work under umbrellas, idle ones sunbathe, the leader dispatches up front, the rest fold away",
+   "The office moves to the seaside; status needs no report"
   ],
   [
    "Squad Leader Dispatch",
@@ -272,14 +272,14 @@
    "Relationships readable at a glance"
   ],
   [
-   "Recreate a Classic App",
-   "Rebuild a beloved old app's idea inside a space",
-   "Using a space as an app"
+   "A space as a mini-app",
+   "A favourite little tool needs no new install: rebuild it inside a space — open, tap, record, play, light as a mini-app",
+   "A space is not just a page, it is a pocket app"
   ],
   [
-   "3D Pop-Up Magic Book",
-   "Pure-code hinged pop-ups, cut-out windows with backlight, curved page turns",
-   "A web page becomes a craft object"
+   "Open a pop-up magic book",
+   "Pages open and castles and star windows stand up by themselves, light through cut-outs, pages bending like paper",
+   "A web page can be a craft object"
   ],
   [
    "One Metaphor Explains Everything",
@@ -287,14 +287,14 @@
    "Complex ideas get a picture"
   ],
   [
-   "Code-animated character theatre",
-   "Still character art plus mouth and blink variants, animated with timeline code: cuts, zooms, comic lettering, every frame controllable",
-   "Motion comes from editing rhythm, not gacha pulls"
+   "One portrait acts a tiny theatre",
+   "One still portrait with blinks, mouth shapes, cuts, zooms and comic words arranged by rhythm — motion without gacha luck",
+   "Motion comes from editing, not luck"
   ],
   [
-   "Three-Way Sync",
-   "Space, board, and notes sync card by card; deletions never auto-propagate",
-   "Edit in one place, present in many"
+   "Three sources complement: write once, present in three",
+   "Play in the space, queue on the board, settle into notes as cards; all three align on the same card, deleting one never secretly deletes the others",
+   "Each place does what it is good at, covering the others"
   ],
   [
    "The coconut is the refresh button",
@@ -302,19 +302,19 @@
    "The element itself performs its state"
   ],
   [
-   "Consumption Center",
-   "Real usage data auto-analyzed, main consumption sources pointed out",
-   "Spending becomes visible"
+   "Quota as an hourglass",
+   "Usage is not cold numbers but an hourglass: how much sand fell, which end leaks fastest — one glance says save or splurge",
+   "Spending gets a shape"
   ],
   [
-   "Empty-result three-state check",
-   "On an empty read, inspect the raw shape and a positive control first; conclude present, confirmed absent, or not-checked — never advance the watermark on not-checked",
-   "Never report a parsing failure as “not found”"
+   "Not found comes in three kinds",
+   "Separate not-found into really absent, not yet checked, and looked in the wrong place. Unchecked never counts as absent",
+   "Empty does not mean absent"
   ],
   [
-   "Three-part error context",
-   "Trigger action, last healthy signal before failure, and head-and-tail of the full error, plus version fingerprint and what is already ruled out",
-   "The fault shrinks to between two steps"
+   "When it breaks, keep three photos",
+   "Do not guess from scratch: keep three photos — what you just did, the last normal screen, the head and tail of the error",
+   "Debugging like a dashcam replay"
   ],
   [
    "Highlight & Annotate",
