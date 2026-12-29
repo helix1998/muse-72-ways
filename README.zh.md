@@ -715,3 +715,18 @@ If these 72 ways gave you an aha moment, a small coffee keeps the beach open. Bu
 **Can I use it commercially?** No — MIT-NC (MIT-style, NonCommercial). See LICENSE.
 
 **How do I cite it?** See CITATION.cff.
+
+## 同体系其他项目 More from the beach
+
+这一套是同一个沙滩皮肤体系的几个公开项目，按需要逛，不用全装：想找灵感先看72种玩法，想整套换皮肤看 Helix Beach OS，只缺一个空间就挑下面对应的单个模板。
+
+- [Helix Beach OS](https://github.com/helix1998/helix-beach-os) — 整套沙滩皮肤与治理方法：从容预算、静默成功、二选否定权、季节模式
+- [有事起奏](https://github.com/helix1998/court-approve) — 审批空间：大事带明细一处批完，没事退朝
+- [百选三](https://github.com/helix1998/top3-of-100) — 从100个候选只选3个，并写清与另外97个的不同
+- [电子魏征](https://github.com/helix1998/wei-zheng-watch) — 监督谏官：毒舌挑毛病，防规矩被悄悄侵蚀
+- [沙滩办公室](https://github.com/helix1998/beach-office-3d) — 谁在干活一眼看：忙撑伞、闲躺椅
+- [空间小岛地图](https://github.com/helix1998/space-island-map) — 空间成岛、联动成桥，生态一目了然
+- [蜂群空间](https://github.com/helix1998/swarm-spaces) — 群体智能联动，信息素达阈值才上报
+- [提问热力图](https://github.com/helix1998/question-heatmap) — 看见自己的提问节奏与好奇心
+
+非官方社区项目，与 Meta 及 Muse 官方无关。
