@@ -445,13 +445,13 @@ Créame un espacio de Muse: «Mapa de conexiones entre espacios». Mecanismo: Lo
 Créame un espacio de Muse: «Feromonas de inteligencia colectiva». Mecanismo: Varios administradores dejan rastros en un bus compartido y solo se eleva al superar un umbral. Reglas: primera pantalla con una frase grande y máximo 3 tarjetas; solo nomina candidatos, yo elijo guardar o no mostrar nunca más; deja vacío lo que no puedas obtener, no inventes; fuentes públicas de solo lectura, sin iniciar sesión ni pedir; verifica releyendo al terminar. Empieza por la versión mínima usable.
 ```
 
-### 47. Flor es elogio, huella es arreglo
-- **La flor marca un ejemplo para aprender; la huella marca algo por mejorar. Las patrullas arreglan primero lo más marcado**
+### 47. Flor es me gusta, huella es no me gusta
+- **La flor significa me gusta; la huella, no me gusta. Sin textos largos: gustos y rechazos se ven al instante**
 - La opinión se vuelve dos botones; el gusto, datos
 - Copia esto a tu Muse:
 
 ```text
-Créame un espacio de Muse: «Flor es elogio, huella es arreglo». Mecanismo: La flor marca un ejemplo para aprender; la huella marca algo por mejorar. Las patrullas arreglan primero lo más marcado. Reglas: primera pantalla con una frase grande y máximo 3 tarjetas; solo nomina candidatos, yo elijo guardar o no mostrar nunca más; deja vacío lo que no puedas obtener, no inventes; fuentes públicas de solo lectura, sin iniciar sesión ni pedir; verifica releyendo al terminar. Empieza por la versión mínima usable.
+Créame un espacio de Muse: «Flor es me gusta, huella es no me gusta». Mecanismo: La flor significa me gusta; la huella, no me gusta. Sin textos largos: gustos y rechazos se ven al instante. Reglas: primera pantalla con una frase grande y máximo 3 tarjetas; solo nomina candidatos, yo elijo guardar o no mostrar nunca más; deja vacío lo que no puedas obtener, no inventes; fuentes públicas de solo lectura, sin iniciar sesión ni pedir; verifica releyendo al terminar. Empieza por la versión mínima usable.
 ```
 
 ### 48. Ancla de personaje en tres capas

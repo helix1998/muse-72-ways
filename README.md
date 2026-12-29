@@ -1,9 +1,5 @@
 # 72 Ways to Play with Muse
 
-![banner](docs/assets/banner.webp)
-
-[目录索引网页](https://helix1998.github.io/muse-72-ways/) · [配书PDF](docs/muse-72-ways-book.pdf) · [edu](https://helix1998.github.io/muse-72-ways/edu.html) · [主题歌](THEME-SONG.md) · [IP代言人](IP.md)
-
 > Turn a personal AI from a chat box into a living city of spaces.
 
 [简体中文](README.zh.md) · [English](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [ไทย](README.th.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [Español](README.es.md) · [Português](README.pt.md)
@@ -449,13 +445,13 @@ Build me a Muse space: “Space Connection Map”. Mechanism: Spaces as islands,
 Build me a Muse space: “Swarm Pheromone Bus”. Mechanism: Multiple managers leave traces on a shared bus; only past a threshold does it escalate. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 47. Flower means praise, footprint means fix
-- **One tap on the flower marks a sample to learn from; one tap on the footprint marks it for improvement. Patrols fix the most-footprinted first**
+### 47. Flower means like, footprint means dislike
+- **One tap on the flower means like; one tap on the footprint means dislike. No essay needed—likes and dislikes are clear at a glance**
 - Feedback becomes two buttons; taste becomes data
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Flower means praise, footprint means fix”. Mechanism: One tap on the flower marks a sample to learn from; one tap on the footprint marks it for improvement. Patrols fix the most-footprinted first. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Flower means like, footprint means dislike”. Mechanism: One tap on the flower means like; one tap on the footprint means dislike. No essay needed—likes and dislikes are clear at a glance. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 48. Three-layer character anchor

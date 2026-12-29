@@ -445,13 +445,13 @@ Crie um espaço do Muse para mim: “Mapa de ligações entre espaços”. Mecan
 Crie um espaço do Muse para mim: “Feromonas de inteligência coletiva”. Mecanismo: Vários administradores deixam rasto num barramento partilhado e só sobe ao passar um limiar. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
-### 47. Flor é elogio, pegada é conserto
-- **A flor marca um exemplo para aprender; a pegada marca o que melhorar. Patrulhas consertam primeiro o mais marcado**
+### 47. Flor é gostei, pegada é não gostei
+- **A flor significa gostei; a pegada, não gostei. Sem texto longo: gostos e rejeições ficam claros num relance**
 - Opinião vira dois botões; gosto vira dado
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Flor é elogio, pegada é conserto”. Mecanismo: A flor marca um exemplo para aprender; a pegada marca o que melhorar. Patrulhas consertam primeiro o mais marcado. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “Flor é gostei, pegada é não gostei”. Mecanismo: A flor significa gostei; a pegada, não gostei. Sem texto longo: gostos e rejeições ficam claros num relance. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
 ### 48. Âncora de personagem em três camadas
