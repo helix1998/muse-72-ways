@@ -4,9 +4,7 @@ d=json.load(open(f"{root}/data/plays.zh.json"))
 cats,plays=d['categories'],d['plays']
 # 8 per category assumed
 groups=[plays[i*8:(i+1)*8] for i in range(9)]
-song="""# 看我七十二变 · Muse主题歌（原创改词灵感版）
-
-> 灵感来自“七十二变”的想象力母题，歌词为本项目原创，只供哼唱与二次创作灵感，不附原曲音频。
+song="""# 看我七十二变 · Muse主题歌
 
 [主歌]
 清晨推开聊天框，海风吹进小书房
