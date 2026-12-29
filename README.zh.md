@@ -1,5 +1,9 @@
 # Muse 的 72 种玩法
 
+![banner](docs/assets/banner.webp)
+
+[目录索引网页](https://helix1998.github.io/muse-72-ways/) · [配书PDF](docs/muse-72-ways-book.pdf) · [edu](https://helix1998.github.io/muse-72-ways/edu.html) · [主题歌](THEME-SONG.md) · [IP代言人](IP.md)
+
 > 把个人 AI 从聊天框，玩成一座会生长的空间城市。
 
 [简体中文](README.zh.md) · [English](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [ไทย](README.th.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [Español](README.es.md) · [Português](README.pt.md)
