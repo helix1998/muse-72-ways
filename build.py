@@ -20,7 +20,7 @@ def readme(lang):
     assert len(d['categories'])==9 and len(d['plays'])==72,(lang,len(d['categories']),len(d['plays']))
     nav=' · '.join(f'[{LANGS[l][0]}](README{"" if l=="en" else "."+l}.md)' for l in LANGS)
     out=[f'# {title}\n',f'> {tag}\n',nav+'\n',
-    '**Unofficial community playbook.** 72 copy-ready Muse space ideas: life OS, daily series, learning labs, knowledge curation, decision governance, multi-agent teams, visual worlds, automation, and creative experiments. Each play ships with a mechanism, why it is fun, and a prompt skeleton you can paste to your own Muse.\n',
+    '**Unofficial community playbook.** 72 copy-ready Muse space ideas: life OS, daily series, learning labs, knowledge curation, decision governance, multi-agent teams, visual worlds, automation, and creative experiments. Each play ships with a mechanism, why it is fun, and a prompt skeleton you can paste to your own Muse. Creativity lives in details: an avatar that changes clothes daily, a coconut that is the refresh button, a flower that means praise, a drink that is the message board — small aha moments nobody expected, until they see it.\n',
     f'**Keywords:** {KEYWORDS}\n','## How to use / 玩法\n1. Pick one play. 2. Copy its prompt skeleton. 3. Replace nothing — the skeleton already carries guardrails: nominate-only candidates, keep-or-never-show-again veto, empty-not-invented data, read-only public sources, verify by reading back. 4. Pilot small; keep, merge, or close after a week.\n']
     for ci,cat in enumerate(d['categories']):
         out.append(f'## {ci+1}. {cat}\n')

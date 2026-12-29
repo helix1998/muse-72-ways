@@ -4,7 +4,7 @@
 
 [简体中文](README.zh.md) · [English](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [ไทย](README.th.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [Español](README.es.md) · [Português](README.pt.md)
 
-**Unofficial community playbook.** 72 copy-ready Muse space ideas: life OS, daily series, learning labs, knowledge curation, decision governance, multi-agent teams, visual worlds, automation, and creative experiments. Each play ships with a mechanism, why it is fun, and a prompt skeleton you can paste to your own Muse.
+**Unofficial community playbook.** 72 copy-ready Muse space ideas: life OS, daily series, learning labs, knowledge curation, decision governance, multi-agent teams, visual worlds, automation, and creative experiments. Each play ships with a mechanism, why it is fun, and a prompt skeleton you can paste to your own Muse. Creativity lives in details: an avatar that changes clothes daily, a coconut that is the refresh button, a flower that means praise, a drink that is the message board — small aha moments nobody expected, until they see it.
 
 **Keywords:** Muse, Muse spaces, Muse玩法, Muse空間, personal AI agent, AI agent spaces, prompt templates, AI productivity, second brain, life OS, agent workflows, multi-agent, AI companion, creative coding, 個人AI, AIエージェント, 개인 AI, AI ส่วนตัว, личный ИИ, ذكاء اصطناعي شخصي, IA personal, IA pessoal
 
@@ -31,13 +31,13 @@ Build me a Muse space: “Life OS Dashboard”. Mechanism: Goals, progress, and 
 Build me a Muse space: “Diary + Wishlist, Activated”. Mechanism: Wishes turn from a list into long-term tasks, with progress logged back into that day's diary. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 03. Notes · Tasks · Wishes in One
-- **Three kinds of lightweight records managed in separate zones of one space**
-- One doorway for small things
+### 03. Status symbol first
+- **Every report opens with one symbol for its state — shell for done, drink for waiting, wave for in progress, lifebuoy for stuck — before any words**
+- You know whether to worry before reading a line
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Notes · Tasks · Wishes in One”. Mechanism: Three kinds of lightweight records managed in separate zones of one space. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Status symbol first”. Mechanism: Every report opens with one symbol for its state — shell for done, drink for waiting, wave for in progress, lifebuoy for stuck — before any words. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 04. Check-Ins from Every Space
@@ -132,13 +132,13 @@ Build me a Muse space: “Daily Top Picks”. Mechanism: Rankings keep only the 
 Build me a Muse space: “First-Time Experiences List”. Mechanism: First-time experiences as a checkable list. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 14. Trending Board Space
-- **External hot sources trimmed to a few items, pointing back to the original site**
-- Not drowned by the feed
+### 14. Candidates sink, never nag
+- **Patrol nominations stay inside the space — no push, no counter, no red dot; you choose when you wander by, and weak nominations never surface**
+- A candidate is not a petition; empty is a finished state
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Trending Board Space”. Mechanism: External hot sources trimmed to a few items, pointing back to the original site. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Candidates sink, never nag”. Mechanism: Patrol nominations stay inside the space — no push, no counter, no red dot; you choose when you wander by, and weak nominations never surface. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 15. Zone of Proximal Development Picks
@@ -206,13 +206,13 @@ Build me a Muse space: “Mistake Log with Spaced Review”. Mechanism: Review a
 Build me a Muse space: “Private Exam Arena”. Mechanism: Build your own question bank, tap to answer, auto-grading, and a heatmap. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 22. Judgment & Language Cards
-- **One-line insights turned into callable cognition cards**
-- Good lines become tools
+### 22. Expand first, converge second
+- **Think in two passes: first only questions that spread possibilities open, then converge into one testable card — never mix the passes**
+- No judging while diverging, no diverging while converging
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Judgment & Language Cards”. Mechanism: One-line insights turned into callable cognition cards. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Expand first, converge second”. Mechanism: Think in two passes: first only questions that spread possibilities open, then converge into one testable card — never mix the passes. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 23. Conclusion-first two-layer notes
@@ -262,13 +262,13 @@ Build me a Muse space: “One-Image Poster Gallery”. Mechanism: Topic-generate
 Build me a Muse space: “The one unclosed tab”. Mechanism: Keep exactly one undecided thing open, with why it stays open and what would close it. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 28. Prompt Library
-- **Multi-level categories, one-tap copy, and variable filling**
-- Good prompts, ready to grab
+### 28. Fill-in-the-blank prompts
+- **Save good prompts as blanks: fixed skeleton, empty variables, one tap to copy and two fields to fill instead of rewriting the whole thing**
+- A prompt becomes a form, not an essay
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Prompt Library”. Mechanism: Multi-level categories, one-tap copy, and variable filling. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Fill-in-the-blank prompts”. Mechanism: Save good prompts as blanks: fixed skeleton, empty variables, one tap to copy and two fields to fill instead of rewriting the whole thing. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 29. Distilled Card Library
@@ -401,13 +401,13 @@ Build me a Muse space: “Virtual Office Desks”. Mechanism: One desk per space
 Build me a Muse space: “Squad Leader Dispatch”. Mechanism: Leader pinned on top, only a few main desks kept, the rest folded on standby. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 43. Space Product-Manager Patrol
-- **A dedicated role patrols each space with improvement plans; the person only chooses**
-- Spaces evolve themselves
+### 43. The drink is the message board
+- **A wordless drink in the corner of every space: tap it to talk to that space keeper, leave a note, hand over a task — no trip back to main chat**
+- Every space gets its own front desk
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Space Product-Manager Patrol”. Mechanism: A dedicated role patrols each space with improvement plans; the person only chooses. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “The drink is the message board”. Mechanism: A wordless drink in the corner of every space: tap it to talk to that space keeper, leave a note, hand over a task — no trip back to main chat. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 44. Remonstrance Role
@@ -437,13 +437,13 @@ Build me a Muse space: “Space Connection Map”. Mechanism: Spaces as islands,
 Build me a Muse space: “Swarm Pheromone Bus”. Mechanism: Multiple managers leave traces on a shared bus; only past a threshold does it escalate. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 47. Personified Managers
-- **Each space has a named manager and a unified header portrait**
-- Every space has a host
+### 47. Flower means praise, footprint means fix
+- **One tap on the flower marks a sample to learn from; one tap on the footprint marks it for improvement. Patrols fix the most-footprinted first**
+- Feedback becomes two buttons; taste becomes data
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Personified Managers”. Mechanism: Each space has a named manager and a unified header portrait. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Flower means praise, footprint means fix”. Mechanism: One tap on the flower marks a sample to learn from; one tap on the footprint marks it for improvement. Patrols fix the most-footprinted first. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 48. Three-layer character anchor
@@ -457,22 +457,22 @@ Build me a Muse space: “Three-layer character anchor”. Mechanism: Identity l
 
 ## 7. Visual Worlds & Immersive Experiences
 
-### 49. Unified Skin System
-- **All spaces share one visual language, each with its own twist**
-- Like one complete world
+### 49. The shell is the approve button
+- **Decisions needing a human do not pop a dialog: tap a wordless scallop shell to approve, details unfold beneath it, the shell closes when done**
+- Approval becomes one gesture, not a window
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Unified Skin System”. Mechanism: All spaces share one visual language, each with its own twist. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “The shell is the approve button”. Mechanism: Decisions needing a human do not pop a dialog: tap a wordless scallop shell to approve, details unfold beneath it, the shell closes when done. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 50. Mascot Header Art
-- **Large full-bleed header, few words, character pinned on top**
-- Opening it feels ceremonial
+### 50. The avatar changes clothes daily
+- **The mascot dresses every day for weather, season and today work; the avatar itself becomes the status bar, no text needed**
+- See what it wears and you know what today is
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Mascot Header Art”. Mechanism: Large full-bleed header, few words, character pinned on top. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “The avatar changes clothes daily”. Mechanism: The mascot dresses every day for weather, season and today work; the avatar itself becomes the status bar, no text needed. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 51. Capability Archipelago Map
@@ -540,13 +540,13 @@ Build me a Muse space: “Code-animated character theatre”. Mechanism: Still c
 Build me a Muse space: “Three-Way Sync”. Mechanism: Space, board, and notes sync card by card; deletions never auto-propagate. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 58. Manual Refresh Button
-- **Spaces that need updates share a manual sync entry with a badge**
-- You control when it updates
+### 58. The coconut is the refresh button
+- **Spaces that sync wear a coconut in the top bar: tap to update, it spins while working and stops when done — no success popup**
+- The element itself performs its state
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Manual Refresh Button”. Mechanism: Spaces that need updates share a manual sync entry with a badge. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “The coconut is the refresh button”. Mechanism: Spaces that sync wear a coconut in the top bar: tap to update, it spins while working and stops when done — no success popup. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 59. Consumption Center
@@ -605,22 +605,22 @@ Build me a Muse space: “Dressed-Up Entrance”. Mechanism: First frame is the 
 
 ## 9. Creative Experiments & Sharing Outward
 
-### 65. Space Template Pack
-- **A set of spaces bundled as an installable template to share**
-- Playbooks you can copy
+### 65. Tap, grey out, keep only undo
+- **Reversible actions like keep or check grey their own button so they cannot be double-tapped, leaving only a small undo — no toast, no message**
+- Proof of done lives in the interface, not the chat
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Space Template Pack”. Mechanism: A set of spaces bundled as an installable template to share. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Tap, grey out, keep only undo”. Mechanism: Reversible actions like keep or check grey their own button so they cannot be double-tapped, leaving only a small undo — no toast, no message. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 66. Spin Off a Single Space
-- **A rare enough single space becomes its own small project**
-- Small and beautiful, each with its own storefront
+### 66. Busy under umbrella, idle on deckchair
+- **Busy characters work under a red umbrella, idle ones sunbathe on a green deckchair; one glance at colour and posture tells who is working**
+- Busy-ness spoken by posture, not numbers
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Spin Off a Single Space”. Mechanism: A rare enough single space becomes its own small project. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Busy under umbrella, idle on deckchair”. Mechanism: Busy characters work under a red umbrella, idle ones sunbathe on a green deckchair; one glance at colour and posture tells who is working. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 67. Identity First, Outward
@@ -632,13 +632,13 @@ Build me a Muse space: “Spin Off a Single Space”. Mechanism: A rare enough s
 Build me a Muse space: “Identity First, Outward”. Mechanism: The landing page's first line says what it is, who it's for, and what you get. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 68. AI Audit Space
-- **Audit prompts, dimensions, real cases, and improvement candidates**
-- A health check for the AI
+### 68. Deletion must read back both sides
+- **Deleting is not done until you read back: old place confirmed gone, new place confirmed present. Missing either, report only pending**
+- Before claiming deleted, prove it is really gone
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “AI Audit Space”. Mechanism: Audit prompts, dimensions, real cases, and improvement candidates. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Deletion must read back both sides”. Mechanism: Deleting is not done until you read back: old place confirmed gone, new place confirmed present. Missing either, report only pending. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 69. Anti-Efficiency Strategy Cards

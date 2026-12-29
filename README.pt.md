@@ -4,7 +4,7 @@
 
 [简体中文](README.zh.md) · [English](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [ไทย](README.th.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [Español](README.es.md) · [Português](README.pt.md)
 
-**Unofficial community playbook.** 72 copy-ready Muse space ideas: life OS, daily series, learning labs, knowledge curation, decision governance, multi-agent teams, visual worlds, automation, and creative experiments. Each play ships with a mechanism, why it is fun, and a prompt skeleton you can paste to your own Muse.
+**Unofficial community playbook.** 72 copy-ready Muse space ideas: life OS, daily series, learning labs, knowledge curation, decision governance, multi-agent teams, visual worlds, automation, and creative experiments. Each play ships with a mechanism, why it is fun, and a prompt skeleton you can paste to your own Muse. Creativity lives in details: an avatar that changes clothes daily, a coconut that is the refresh button, a flower that means praise, a drink that is the message board — small aha moments nobody expected, until they see it.
 
 **Keywords:** Muse, Muse spaces, Muse玩法, Muse空間, personal AI agent, AI agent spaces, prompt templates, AI productivity, second brain, life OS, agent workflows, multi-agent, AI companion, creative coding, 個人AI, AIエージェント, 개인 AI, AI ส่วนตัว, личный ИИ, ذكاء اصطناعي شخصي, IA personal, IA pessoal
 
@@ -31,13 +31,13 @@ Crie um espaço do Muse para mim: “Painel geral do sistema operacional da vida
 Crie um espaço do Muse para mim: “Diário + lista de desejos que ganha vida”. Mecanismo: Um desejo passa da lista a tarefa de longo prazo e o avanço volta ao diário do dia. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
-### 03. Notas, tarefas e desejos num só lugar
-- **Três tipos de registos leves, organizados por zonas no mesmo espaço**
-- Uma só porta para as coisas pequenas
+### 03. Símbolo de estado primeiro
+- **Cada relatório abre com um símbolo de estado: concha pronto, bebida esperando, onda em curso, boia travado**
+- Você sabe se preocupar antes de ler
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Notas, tarefas e desejos num só lugar”. Mecanismo: Três tipos de registos leves, organizados por zonas no mesmo espaço. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “Símbolo de estado primeiro”. Mecanismo: Cada relatório abre com um símbolo de estado: concha pronto, bebida esperando, onda em curso, boia travado. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
 ### 04. Registo de constância de todos os espaços
@@ -132,13 +132,13 @@ Crie um espaço do Muse para mim: “Os dez melhores do dia”. Mecanismo: A lis
 Crie um espaço do Muse para mim: “Lista de primeiras vezes”. Mecanismo: Fazer algo pela primeira vez vira uma lista para assinalar. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
-### 14. Espaço de tendências
-- **Das fontes externas de moda tiram-se só uns poucos temas e liga-se de volta ao sítio original**
-- Sem te afogares no fluxo de informação
+### 14. Candidatos afundam, sem pressa
+- **As indicações ficam dentro do espaço: sem avisos, contadores nem ponto vermelho; você escolhe ao passar**
+- Candidato não é petição; vazio também é acabado
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Espaço de tendências”. Mecanismo: Das fontes externas de moda tiram-se só uns poucos temas e liga-se de volta ao sítio original. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “Candidatos afundam, sem pressa”. Mecanismo: As indicações ficam dentro do espaço: sem avisos, contadores nem ponto vermelho; você escolhe ao passar. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
 ### 15. Temas na tua zona de desenvolvimento próximo
@@ -206,13 +206,13 @@ Crie um espaço do Muse para mim: “Revisão espaçada de erros”. Mecanismo: 
 Crie um espaço do Muse para mim: “Campo de avaliação privado”. Mecanismo: Banco de perguntas próprio, respostas por toque, correção automática e mapa de calor. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
-### 22. Cartões de juízo e linguagem
-- **Uma ideia numa frase vira cartão cognitivo reutilizável**
-- As frases brilhantes viram ferramentas
+### 22. Primeiro expandir, depois convergir
+- **Pensar em duas passadas: primeiro só perguntas que abrem possibilidades, depois convergir num cartão testável**
+- Sem julgar ao divergir, sem divergir ao convergir
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Cartões de juízo e linguagem”. Mecanismo: Uma ideia numa frase vira cartão cognitivo reutilizável. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “Primeiro expandir, depois convergir”. Mecanismo: Pensar em duas passadas: primeiro só perguntas que abrem possibilidades, depois convergir num cartão testável. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
 ### 23. Notas em duas camadas, conclusão primeiro
@@ -262,13 +262,13 @@ Crie um espaço do Muse para mim: “Guia visual tudo numa imagem”. Mecanismo:
 Crie um espaço do Muse para mim: “A única aba não fechada”. Mecanismo: Deixe aberta exatamente uma coisa indecisa, com por que continua aberta e o que a fecharia. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
-### 28. Biblioteca de prompts
-- **Categorias em vários níveis + copiar com um toque + preencher variáveis**
-- Os bons prompts à mão quando precisas
+### 28. Prompts de preencher lacunas
+- **Guarde bons prompts como lacunas: esqueleto fixo, variáveis vazias, copiar e preencher dois campos**
+- O prompt vira formulário, não redação
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Biblioteca de prompts”. Mecanismo: Categorias em vários níveis + copiar com um toque + preencher variáveis. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “Prompts de preencher lacunas”. Mecanismo: Guarde bons prompts como lacunas: esqueleto fixo, variáveis vazias, copiar e preencher dois campos. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
 ### 29. Biblioteca de cartões destilados
@@ -401,13 +401,13 @@ Crie um espaço do Muse para mim: “Postos de escritório virtual”. Mecanismo
 Crie um espaço do Muse para mim: “Líder de equipa que distribui tarefas”. Mecanismo: O líder no topo, só uns poucos postos principais e o resto dobrado em espera. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
-### 43. Patrulha do gestor de produto de espaços
-- **Uma pessoa dedicada patrulha cada espaço e propõe melhorias; tu só escolhes**
-- Os espaços evoluem sozinhos
+### 43. A bebida é o mural
+- **Uma bebida sem texto no canto de cada espaço: toque para falar com o guardião, deixar recado e passar tarefa**
+- Cada espaço ganha sua recepção
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Patrulha do gestor de produto de espaços”. Mecanismo: Uma pessoa dedicada patrulha cada espaço e propõe melhorias; tu só escolhes. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “A bebida é o mural”. Mecanismo: Uma bebida sem texto no canto de cada espaço: toque para falar com o guardião, deixar recado e passar tarefa. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
 ### 44. Papel de supervisão que se atreve a corrigir
@@ -437,13 +437,13 @@ Crie um espaço do Muse para mim: “Mapa de ligações entre espaços”. Mecan
 Crie um espaço do Muse para mim: “Feromonas de inteligência coletiva”. Mecanismo: Vários administradores deixam rasto num barramento partilhado e só sobe ao passar um limiar. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
-### 47. Administradores com personalidade
-- **Cada espaço tem um administrador com alcunha e retrato unificado**
-- O espaço tem dono
+### 47. Flor é elogio, pegada é conserto
+- **A flor marca um exemplo para aprender; a pegada marca o que melhorar. Patrulhas consertam primeiro o mais marcado**
+- Opinião vira dois botões; gosto vira dado
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Administradores com personalidade”. Mecanismo: Cada espaço tem um administrador com alcunha e retrato unificado. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “Flor é elogio, pegada é conserto”. Mecanismo: A flor marca um exemplo para aprender; a pegada marca o que melhorar. Patrulhas consertam primeiro o mais marcado. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
 ### 48. Âncora de personagem em três camadas
@@ -457,22 +457,22 @@ Crie um espaço do Muse para mim: “Âncora de personagem em três camadas”. 
 
 ## 7. Mundo visual e experiência imersiva
 
-### 49. Sistema de pele unificado
-- **Todos os espaços partilham uma linguagem visual, cada um com a sua diferença**
-- Como um mundo completo
+### 49. A concha é o botão de aprovar
+- **O que precisa de decisão humana não abre diálogo: toque uma concha sem texto para aprovar; o detalhe abre embaixo**
+- Aprovar vira um gesto, não uma janela
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Sistema de pele unificado”. Mecanismo: Todos os espaços partilham uma linguagem visual, cada um com a sua diferença. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “A concha é o botão de aprovar”. Mecanismo: O que precisa de decisão humana não abre diálogo: toque uma concha sem texto para aprovar; o detalhe abre embaixo. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
-### 50. Retrato da mascote
-- **Imagem de cabeçalho grande e completa, pouco texto e a personagem no topo**
-- Abrir já tem cerimónia
+### 50. O avatar troca de roupa todo dia
+- **O mascote se veste todo dia conforme clima, estação e trabalho de hoje; o avatar é a barra de status, sem texto**
+- Pela roupa você sabe como é hoje
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Retrato da mascote”. Mecanismo: Imagem de cabeçalho grande e completa, pouco texto e a personagem no topo. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “O avatar troca de roupa todo dia”. Mecanismo: O mascote se veste todo dia conforme clima, estação e trabalho de hoje; o avatar é a barra de status, sem texto. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
 ### 51. Mapa-arquipélago de capacidades
@@ -540,13 +540,13 @@ Crie um espaço do Muse para mim: “Teatro de personagens animado com código�
 Crie um espaço do Muse para mim: “Sincronização a três bandas”. Mecanismo: Espaço, quadro e notas sincronizam cartão a cartão; apagar não se propaga sozinho. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
-### 58. Botão de atualização manual
-- **Os espaços que precisam de atualização têm entrada manual de sincronização e distintivo**
-- Tu controlas quando atualiza
+### 58. O coco é o botão de atualizar
+- **Espaços que sincronizam têm um coco no topo: toque, ele gira enquanto trabalha e para ao terminar, sem janela de sucesso**
+- O elemento encena o próprio estado
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Botão de atualização manual”. Mecanismo: Os espaços que precisam de atualização têm entrada manual de sincronização e distintivo. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “O coco é o botão de atualizar”. Mecanismo: Espaços que sincronizam têm um coco no topo: toque, ele gira enquanto trabalha e para ao terminar, sem janela de sucesso. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
 ### 59. Centro de consumo
@@ -605,22 +605,22 @@ Crie um espaço do Muse para mim: “Entrada já vestida a rigor”. Mecanismo: 
 
 ## 9. Experimentos criativos e partilha para fora
 
-### 65. Kit de modelos de espaços
-- **Um conjunto de espaços embala-se como modelo instalável para partilhar**
-- A forma de jogar pode copiar-se
+### 65. Tocou, ficou cinza, só desfazer
+- **Ações reversíveis deixam o botão cinza para não repetir e mantêm só um pequeno desfazer, sem avisos**
+- A prova de pronto vive na interface, não no chat
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Kit de modelos de espaços”. Mecanismo: Um conjunto de espaços embala-se como modelo instalável para partilhar. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “Tocou, ficou cinza, só desfazer”. Mecanismo: Ações reversíveis deixam o botão cinza para não repetir e mantêm só um pequeno desfazer, sem avisos. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
-### 66. Um espaço separa-se como projeto independente
-- **Um espaço suficientemente singular vira projeto pequeno próprio**
-- Pequeno e bonito, cada um com a sua fachada
+### 66. Ocupado sob guarda-sol, livre na espreguiçadeira
+- **Ocupados trabalham sob guarda-sol vermelho, livres tomam sol na espreguiçadeira verde; cor e postura dizem tudo**
+- Ocupação se diz com postura, não números
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Um espaço separa-se como projeto independente”. Mecanismo: Um espaço suficientemente singular vira projeto pequeno próprio. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “Ocupado sob guarda-sol, livre na espreguiçadeira”. Mecanismo: Ocupados trabalham sob guarda-sol vermelho, livres tomam sol na espreguiçadeira verde; cor e postura dizem tudo. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
 ### 67. Apresentar-se primeiro para fora
@@ -632,13 +632,13 @@ Crie um espaço do Muse para mim: “Um espaço separa-se como projeto independe
 Crie um espaço do Muse para mim: “Apresentar-se primeiro para fora”. Mecanismo: A primeira frase da página diz o que é, para quem e o que se ganha. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
-### 68. Espaço de auditoria de IA
-- **Prompts de auditoria, dimensões, casos reais e candidatos a melhoria**
-- Fazer um check-up à IA
+### 68. Apagar exige reler os dois lados
+- **Apagar não termina até reler: o lugar velho sumiu e o novo está lá. Faltando um, só pendente**
+- Antes de dizer apagado, prove que sumiu
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Espaço de auditoria de IA”. Mecanismo: Prompts de auditoria, dimensões, casos reais e candidatos a melhoria. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “Apagar exige reler os dois lados”. Mecanismo: Apagar não termina até reler: o lugar velho sumiu e o novo está lá. Faltando um, só pendente. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
 ### 69. Cartões de estratégia antieficiência
