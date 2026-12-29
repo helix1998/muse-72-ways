@@ -720,8 +720,8 @@ If these 72 ways gave you an aha moment, a small coffee keeps the beach open. Bu
 
 这一套是同一个沙滩皮肤体系的几个公开项目，按需要逛，不用全装：想找灵感先看72种玩法，想整套换皮肤看 Helix Beach OS，只缺一个空间就挑下面对应的单个模板。
 
-- [Muse 72 配套技能](https://github.com/helix1998/muse-72-skills) — 72种玩法逐条配一个技能，装上你的 Muse 就知道怎么做、守什么边界、怎么验收
 - [Helix Beach OS](https://github.com/helix1998/helix-beach-os) — 整套沙滩皮肤与治理方法：从容预算、静默成功、二选否定权、季节模式
+- [Muse 72 配套技能](https://github.com/helix1998/muse-72-skills) — 72种玩法逐条配套技能，装一个，你的 Muse 就知道怎么做、守什么边界、怎么验收
 - [有事起奏](https://github.com/helix1998/court-approve) — 审批空间：大事带明细一处批完，没事退朝
 - [百选三](https://github.com/helix1998/top3-of-100) — 从100个候选只选3个，并写清与另外97个的不同
 - [电子魏征](https://github.com/helix1998/wei-zheng-watch) — 监督谏官：毒舌挑毛病，防规矩被悄悄侵蚀
