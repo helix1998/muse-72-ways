@@ -2,6 +2,8 @@
 
 > 把個人 AI 從聊天框，玩成一座會生長的空間城市。
 
+> **先玩一个 / Play one first:** 挑最心动的一条复制给你的 Muse，7天后只留真用上的。玩出新花样欢迎提 Issue 分享；觉得有用点 Star。支持见文末 Support / 支持（咖啡收款未设置，暂不能收款）。
+
 [简体中文](README.zh.md) · [English](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [ไทย](README.th.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [Español](README.es.md) · [Português](README.pt.md)
 
 創意多在細節裡：每天頭像換一身衣服，椰子是更新按鈕，花是點讚，飲料是留言板——別人沒想到，原來可以這樣玩，這就是 aha 時刻。
@@ -687,6 +689,9 @@
 
 ## Community inspiration sources
 Eight plays in this edition were distilled from public, read-only study of the Muse community board 2.5ちゃんねる (25ch.jp) on 2026-12-29: conclusion-first notes https://25ch.jp/thread/32253 · the one unclosed tab https://25ch.jp/thread/32222 · delivery prediction https://25ch.jp/thread/32227 and https://25ch.jp/thread/32232 · character anchor https://25ch.jp/thread/32258 · code-animated theatre https://25ch.jp/thread/32223 · empty-result and error-context checks https://25ch.jp/thread/32232 and https://25ch.jp/thread/32252 · spec-aligned pricing https://25ch.jp/thread/32259 · space playmates https://25ch.jp/thread/32262 . Mechanisms were rewritten in our own words; no private information is included.
+
+## Support / 支持
+If these 72 ways gave you an aha moment, a small coffee keeps the beach open. Buy Me a Coffee: https://buymeacoffee.com/helix1998 (page live, payout not set up yet — tips cannot be received until payout is configured). 爱发电 Afdian: https://afdian.com/a/helix1998 . No pressure, no subscription required; starring and sharing a new play helps just as much.
 
 ## FAQ
 **What is this?** A multilingual, copy-ready catalog of 72 Muse space patterns in 10 languages.

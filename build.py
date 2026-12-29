@@ -20,7 +20,7 @@ def readme(lang):
     name,title,tag,copy,prompt=LANGS[lang]; d=load(lang)
     assert len(d['categories'])==9 and len(d['plays'])==72,(lang,len(d['categories']),len(d['plays']))
     nav=' · '.join(f'[{LANGS[l][0]}](README{"" if l=="en" else "."+l}.md)' for l in LANGS)
-    out=[f'# {title}\n',f'> {tag}\n',nav+'\n', INTRO[lang]+'\n',
+    out=[f'# {title}\n',f'> {tag}\n','> **先玩一个 / Play one first:** 挑最心动的一条复制给你的 Muse，7天后只留真用上的。玩出新花样欢迎提 Issue 分享；觉得有用点 Star。支持见文末 Support / 支持（咖啡收款未设置，暂不能收款）。\n',nav+'\n', INTRO[lang]+'\n',
     '**Unofficial community playbook.** 72 copy-ready Muse space ideas: life OS, daily series, learning labs, knowledge curation, decision governance, multi-agent teams, visual worlds, automation, and creative experiments. Each play ships with a mechanism, why it is fun, and a prompt skeleton you can paste to your own Muse. Creativity lives in details: an avatar that changes clothes daily, a coconut that is the refresh button, a flower that means praise, a drink that is the message board — small aha moments nobody expected, until they see it.\n',
     f'**Keywords:** {KEYWORDS}\n','## How to use / 玩法\n1. Pick one play. 2. Copy its prompt skeleton. 3. Replace nothing — the skeleton already carries guardrails: nominate-only candidates, keep-or-never-show-again veto, empty-not-invented data, read-only public sources, verify by reading back. 4. Pilot small; keep, merge, or close after a week.\n']
     for ci,cat in enumerate(d['categories']):
@@ -29,6 +29,7 @@ def readme(lang):
             n=ci*8+i+1; t,mech,why=d['plays'][ci*8+i]
             out.append(f'### {n:02d}. {t}\n- **{mech}**\n- {why}\n- {copy}:\n\n```text\n{prompt.format(title=t,mech=mech)}\n```\n')
     out.append('## Community inspiration sources\nEight plays in this edition were distilled from public, read-only study of the Muse community board 2.5ちゃんねる (25ch.jp) on 2026-12-29: conclusion-first notes https://25ch.jp/thread/32253 · the one unclosed tab https://25ch.jp/thread/32222 · delivery prediction https://25ch.jp/thread/32227 and https://25ch.jp/thread/32232 · character anchor https://25ch.jp/thread/32258 · code-animated theatre https://25ch.jp/thread/32223 · empty-result and error-context checks https://25ch.jp/thread/32232 and https://25ch.jp/thread/32252 · spec-aligned pricing https://25ch.jp/thread/32259 · space playmates https://25ch.jp/thread/32262 . Mechanisms were rewritten in our own words; no private information is included.\n')
+    out.append('## Support / 支持\nIf these 72 ways gave you an aha moment, a small coffee keeps the beach open. Buy Me a Coffee: https://buymeacoffee.com/helix1998 (page live, payout not set up yet — tips cannot be received until payout is configured). 爱发电 Afdian: https://afdian.com/a/helix1998 . No pressure, no subscription required; starring and sharing a new play helps just as much.\n')
     out.append('## FAQ\n**What is this?** A multilingual, copy-ready catalog of 72 Muse space patterns in 10 languages.\n\n**Is it official?** No. Unofficial community templates, not affiliated with Meta.\n\n**Can I use it commercially?** No — MIT-NC (MIT-style, NonCommercial). See LICENSE.\n\n**How do I cite it?** See CITATION.cff.\n')
     return '\n'.join(out)
 for lang in LANGS:
