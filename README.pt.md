@@ -418,13 +418,13 @@ Crie um espaço do Muse para mim: “Líder de equipa que distribui tarefas”. 
 Crie um espaço do Muse para mim: “A bebida é o mural”. Mecanismo: Uma bebida sem texto no canto de cada espaço: toque para falar com o guardião, deixar recado e passar tarefa. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
-### 44. Papel de supervisão que se atreve a corrigir
-- **Um papel independente procura falhas e propõe candidatos a correção**
-- O sistema tem o seu próprio censor que fala claro
+### 44. O Wei Zheng eletrônico que nos xinga
+- **Convide um conselheiro franco para morar no sistema: xinga sua preguiça, os atalhos da IA e regras erodindo, depois uma sugestão corrigível**
+- Elogio demais; alguém precisa dizer o feio
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Papel de supervisão que se atreve a corrigir”. Mecanismo: Um papel independente procura falhas e propõe candidatos a correção. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “O Wei Zheng eletrônico que nos xinga”. Mecanismo: Convide um conselheiro franco para morar no sistema: xinga sua preguiça, os atalhos da IA e regras erodindo, depois uma sugestão corrigível. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
 ### 45. Mapa de ligações entre espaços
@@ -483,13 +483,13 @@ Crie um espaço do Muse para mim: “A concha é o botão de aprovar”. Mecanis
 Crie um espaço do Muse para mim: “O avatar troca de roupa todo dia”. Mecanismo: O mascote se veste todo dia conforme clima, estação e trabalho de hoje; o avatar é a barra de status, sem texto. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
-### 51. Mapa-arquipélago de capacidades
-- **As capacidades viram terreno explorável; reconheces cada nó pela forma**
-- O mapa é o manual
+### 51. Capacidade como maré, não nota
+- **Sem notas: o usado há pouco é maré alta, o intocado é maré baixa sem vergonha; o mar volta**
+- Força é estação, não veredito
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Mapa-arquipélago de capacidades”. Mecanismo: As capacidades viram terreno explorável; reconheces cada nó pela forma. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “Capacidade como maré, não nota”. Mecanismo: Sem notas: o usado há pouco é maré alta, o intocado é maré baixa sem vergonha; o mar volta. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
 ### 52. Mapa mental sistema solar
@@ -622,13 +622,13 @@ Crie um espaço do Muse para mim: “Entrada já vestida a rigor”. Mecanismo: 
 Crie um espaço do Muse para mim: “Tocou, ficou cinza, só desfazer”. Mecanismo: Ações reversíveis deixam o botão cinza para não repetir e mantêm só um pequeno desfazer, sem avisos. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
-### 66. Ocupado sob guarda-sol, livre na espreguiçadeira
-- **Ocupados trabalham sob guarda-sol vermelho, livres tomam sol na espreguiçadeira verde; cor e postura dizem tudo**
-- Ocupação se diz com postura, não números
+### 66. Regue seus espaços um pouco todo dia
+- **Espaços usados são vasos: abrir, anotar, marcar é regar e as folhas revivem; descuidar só murcha, sem castigo**
+- Constância como planta, não tabela
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Ocupado sob guarda-sol, livre na espreguiçadeira”. Mecanismo: Ocupados trabalham sob guarda-sol vermelho, livres tomam sol na espreguiçadeira verde; cor e postura dizem tudo. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “Regue seus espaços um pouco todo dia”. Mecanismo: Espaços usados são vasos: abrir, anotar, marcar é regar e as folhas revivem; descuidar só murcha, sem castigo. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
 ### 67. Apresentar-se primeiro para fora

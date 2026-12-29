@@ -418,13 +418,13 @@ Build me a Muse space: “Squad Leader Dispatch”. Mechanism: Leader pinned on 
 Build me a Muse space: “The drink is the message board”. Mechanism: A wordless drink in the corner of every space: tap it to talk to that space keeper, leave a note, hand over a task — no trip back to main chat. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 44. Remonstrance Role
-- **An independent role whose job is fault-finding and filing remonstrance candidates**
-- A censor inside the system
+### 44. The resident scold who roasts us
+- **Invite a blunt remonstrator to live in the system: roasting your laziness, the AI shortcuts, and rules quietly eroding — then one fixable suggestion, applied only if you nod**
+- Too much praise; someone must dare say the ugly part
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Remonstrance Role”. Mechanism: An independent role whose job is fault-finding and filing remonstrance candidates. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “The resident scold who roasts us”. Mechanism: Invite a blunt remonstrator to live in the system: roasting your laziness, the AI shortcuts, and rules quietly eroding — then one fixable suggestion, applied only if you nod. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 45. Space Connection Map
@@ -483,13 +483,13 @@ Build me a Muse space: “The shell is the approve button”. Mechanism: Decisio
 Build me a Muse space: “The avatar changes clothes daily”. Mechanism: The mascot dresses every day for weather, season and today work; the avatar itself becomes the status bar, no text needed. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 51. Capability Archipelago Map
-- **Capabilities as explorable terrain, nodes recognized by shape**
-- The map is the manual
+### 51. Ability as tide, not score
+- **No scores for ability, watch tides: lately used is high tide, long untouched is low tide — low tide shames nobody, the sea returns**
+- Strength is a season, not a verdict
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Capability Archipelago Map”. Mechanism: Capabilities as explorable terrain, nodes recognized by shape. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Ability as tide, not score”. Mechanism: No scores for ability, watch tides: lately used is high tide, long untouched is low tide — low tide shames nobody, the sea returns. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 52. Solar-System Mind Map
@@ -622,13 +622,13 @@ Build me a Muse space: “Dressed-Up Entrance”. Mechanism: First frame is the 
 Build me a Muse space: “Tap, grey out, keep only undo”. Mechanism: Reversible actions like keep or check grey their own button so they cannot be double-tapped, leaving only a small undo — no toast, no message. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 66. Busy under umbrella, idle on deckchair
-- **Busy characters work under a red umbrella, idle ones sunbathe on a green deckchair; one glance at colour and posture tells who is working**
-- Busy-ness spoken by posture, not numbers
+### 66. Water your spaces a little daily
+- **Spaces you use are potted plants: opening, noting, checking is watering and leaves perk up; neglect only wilts, no penalty, no nagging**
+- Persistence as a plant, not a streak table
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Busy under umbrella, idle on deckchair”. Mechanism: Busy characters work under a red umbrella, idle ones sunbathe on a green deckchair; one glance at colour and posture tells who is working. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Water your spaces a little daily”. Mechanism: Spaces you use are potted plants: opening, noting, checking is watering and leaves perk up; neglect only wilts, no penalty, no nagging. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 67. Identity First, Outward

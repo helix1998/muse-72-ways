@@ -418,13 +418,13 @@ Créame un espacio de Muse: «Líder de equipo que reparte tareas». Mecanismo: 
 Créame un espacio de Muse: «La bebida es el tablón». Mecanismo: Una bebida sin texto en la esquina de cada espacio: tócala para hablar con su encargado, dejar nota y encargar algo. Reglas: primera pantalla con una frase grande y máximo 3 tarjetas; solo nomina candidatos, yo elijo guardar o no mostrar nunca más; deja vacío lo que no puedas obtener, no inventes; fuentes públicas de solo lectura, sin iniciar sesión ni pedir; verifica releyendo al terminar. Empieza por la versión mínima usable.
 ```
 
-### 44. Rol de supervisión que se atreve a corregir
-- **Un rol independiente busca fallos y propone candidatos a corrección**
-- El sistema tiene su propio censor que habla claro
+### 44. El Wei Zheng electrónico que nos regaña
+- **Invita a un consejero franco a vivir en el sistema: regaña tu pereza, los atajos de la IA y las reglas que se erosionan, luego una sugerencia arreglable**
+- Demasiados elogios; alguien debe decir lo feo
 - Copia esto a tu Muse:
 
 ```text
-Créame un espacio de Muse: «Rol de supervisión que se atreve a corregir». Mecanismo: Un rol independiente busca fallos y propone candidatos a corrección. Reglas: primera pantalla con una frase grande y máximo 3 tarjetas; solo nomina candidatos, yo elijo guardar o no mostrar nunca más; deja vacío lo que no puedas obtener, no inventes; fuentes públicas de solo lectura, sin iniciar sesión ni pedir; verifica releyendo al terminar. Empieza por la versión mínima usable.
+Créame un espacio de Muse: «El Wei Zheng electrónico que nos regaña». Mecanismo: Invita a un consejero franco a vivir en el sistema: regaña tu pereza, los atajos de la IA y las reglas que se erosionan, luego una sugerencia arreglable. Reglas: primera pantalla con una frase grande y máximo 3 tarjetas; solo nomina candidatos, yo elijo guardar o no mostrar nunca más; deja vacío lo que no puedas obtener, no inventes; fuentes públicas de solo lectura, sin iniciar sesión ni pedir; verifica releyendo al terminar. Empieza por la versión mínima usable.
 ```
 
 ### 45. Mapa de conexiones entre espacios
@@ -483,13 +483,13 @@ Créame un espacio de Muse: «La concha es el botón de aprobar». Mecanismo: Lo
 Créame un espacio de Muse: «El avatar se cambia a diario». Mecanismo: La mascota se viste cada día según clima, estación y trabajo de hoy; el avatar es la barra de estado, sin texto. Reglas: primera pantalla con una frase grande y máximo 3 tarjetas; solo nomina candidatos, yo elijo guardar o no mostrar nunca más; deja vacío lo que no puedas obtener, no inventes; fuentes públicas de solo lectura, sin iniciar sesión ni pedir; verifica releyendo al terminar. Empieza por la versión mínima usable.
 ```
 
-### 51. Mapa de archipiélago de capacidades
-- **Las capacidades se vuelven terreno explorable; reconoces cada nodo por su forma**
-- El mapa es el manual
+### 51. La capacidad como marea, no nota
+- **Sin notas: lo usado hace poco es marea alta, lo no tocado marea baja que no avergüenza; el mar vuelve**
+- La fuerza es estación, no veredicto
 - Copia esto a tu Muse:
 
 ```text
-Créame un espacio de Muse: «Mapa de archipiélago de capacidades». Mecanismo: Las capacidades se vuelven terreno explorable; reconoces cada nodo por su forma. Reglas: primera pantalla con una frase grande y máximo 3 tarjetas; solo nomina candidatos, yo elijo guardar o no mostrar nunca más; deja vacío lo que no puedas obtener, no inventes; fuentes públicas de solo lectura, sin iniciar sesión ni pedir; verifica releyendo al terminar. Empieza por la versión mínima usable.
+Créame un espacio de Muse: «La capacidad como marea, no nota». Mecanismo: Sin notas: lo usado hace poco es marea alta, lo no tocado marea baja que no avergüenza; el mar vuelve. Reglas: primera pantalla con una frase grande y máximo 3 tarjetas; solo nomina candidatos, yo elijo guardar o no mostrar nunca más; deja vacío lo que no puedas obtener, no inventes; fuentes públicas de solo lectura, sin iniciar sesión ni pedir; verifica releyendo al terminar. Empieza por la versión mínima usable.
 ```
 
 ### 52. Mapa mental sistema solar
@@ -622,13 +622,13 @@ Créame un espacio de Muse: «Entrada ya vestida de gala». Mecanismo: El primer
 Créame un espacio de Muse: «Tocar, ponerse gris, solo deshacer». Mecanismo: Las acciones reversibles ponen gris su botón para no repetirlas y dejan solo un pequeño deshacer, sin avisos. Reglas: primera pantalla con una frase grande y máximo 3 tarjetas; solo nomina candidatos, yo elijo guardar o no mostrar nunca más; deja vacío lo que no puedas obtener, no inventes; fuentes públicas de solo lectura, sin iniciar sesión ni pedir; verifica releyendo al terminar. Empieza por la versión mínima usable.
 ```
 
-### 66. Ocupado bajo sombrilla, libre en tumbona
-- **Los ocupados trabajan bajo sombrilla roja, los libres toman sol en tumbona verde; color y postura lo dicen todo**
-- La ocupación se dice con postura, no números
+### 66. Riega tus espacios un poco cada día
+- **Los espacios usados son macetas: abrir, anotar, marcar es regar y las hojas reviven; descuidar solo marchita, sin castigo**
+- Constancia como planta, no tabla
 - Copia esto a tu Muse:
 
 ```text
-Créame un espacio de Muse: «Ocupado bajo sombrilla, libre en tumbona». Mecanismo: Los ocupados trabajan bajo sombrilla roja, los libres toman sol en tumbona verde; color y postura lo dicen todo. Reglas: primera pantalla con una frase grande y máximo 3 tarjetas; solo nomina candidatos, yo elijo guardar o no mostrar nunca más; deja vacío lo que no puedas obtener, no inventes; fuentes públicas de solo lectura, sin iniciar sesión ni pedir; verifica releyendo al terminar. Empieza por la versión mínima usable.
+Créame un espacio de Muse: «Riega tus espacios un poco cada día». Mecanismo: Los espacios usados son macetas: abrir, anotar, marcar es regar y las hojas reviven; descuidar solo marchita, sin castigo. Reglas: primera pantalla con una frase grande y máximo 3 tarjetas; solo nomina candidatos, yo elijo guardar o no mostrar nunca más; deja vacío lo que no puedas obtener, no inventes; fuentes públicas de solo lectura, sin iniciar sesión ni pedir; verifica releyendo al terminar. Empieza por la versión mínima usable.
 ```
 
 ### 67. Presentarse primero hacia fuera
