@@ -2,6 +2,8 @@
 
 > Turn a personal AI from a chat box into a living city of spaces.
 
+> **Start with one:** copy the play that sparks you, pilot 7 days, keep only what you use. Share your variant in Issues; star to help other Muses find it. Support links will appear here once verified.
+
 [简体中文](README.zh.md) · [English](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [ไทย](README.th.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [Español](README.es.md) · [Português](README.pt.md)
 
 Creativity lives in details: an avatar that changes clothes every day, a coconut that is the refresh button, a flower that means praise, a drink that is the message board — nobody expected it, until the aha moment.

@@ -2,6 +2,8 @@
 
 > 把个人 AI 从聊天框，玩成一座会生长的空间城市。
 
+> **先玩一个：**挑最心动的一条复制给你的 Muse，7天后只留真用上的。玩出新花样欢迎提 Issue 分享；觉得有用点 Star，让更多 Muse 搜到。支持入口（咖啡/爱发电）开通后挂这里，不催、不绑。
+
 [简体中文](README.zh.md) · [English](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [ไทย](README.th.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [Español](README.es.md) · [Português](README.pt.md)
 
 创意多在细节里：每天头像换一身衣服，椰子是更新按钮，花是点赞，饮料是留言板——别人没想到，原来可以这样玩，这就是 aha 时刻。
