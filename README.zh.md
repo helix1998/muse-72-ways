@@ -21,6 +21,20 @@
 ## How to use / 玩法
 1. Pick one play. 2. Copy its prompt skeleton. 3. Replace nothing — the skeleton already carries guardrails: nominate-only candidates, keep-or-never-show-again veto, empty-not-invented data, read-only public sources, verify by reading back. 4. Pilot small; keep, merge, or close after a week.
 
+## 示例：花是点赞，脚印是踩（照着做一遍）
+
+不用先读完72条。拿第47条练一次手，全程三步：
+
+1. **复制**下面这段（网站上点卡片里的「复制玩法」也一样）。
+2. **粘贴**给你的 Muse，发送。不用改字，不用填空。
+3. **看结果**：你会得到一个空间，顶栏有一朵花和一只脚印——点花是喜欢，点脚印是不喜欢，不用写小作文。真用7天，喜欢就收录，不喜欢就不再推。
+
+```text
+请为我建一个 Muse 空间：「花是点赞，脚印是踩」。机制：空间顶栏一朵花点一下是喜欢，一只脚印点一下是不喜欢；好坏不用写小作文，喜欢和不喜欢一眼分清。要求：首屏一句大字、最多3张要办卡；候选只提名、我二选收录或不再推；没抓到的数据标空不编造；只读公开信息，不登录不下单；完成回读确认。先给我最小可用版。
+```
+
+其余71条同理：挑最心动的一条，复制，粘贴，试7天。网站版（可搜索、点一下复制）：https://helix1998.github.io/muse-72-ways/
+
 ## 1. 日常陪伴与生活操作系统
 
 ### 01. 人生操作系统总览
@@ -701,4 +715,3 @@ If these 72 ways gave you an aha moment, a small coffee keeps the beach open. Bu
 **Can I use it commercially?** No — MIT-NC (MIT-style, NonCommercial). See LICENSE.
 
 **How do I cite it?** See CITATION.cff.
-

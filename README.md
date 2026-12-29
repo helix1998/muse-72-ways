@@ -21,6 +21,20 @@ Open the gate of everyone imagination.
 ## How to use / 玩法
 1. Pick one play. 2. Copy its prompt skeleton. 3. Replace nothing — the skeleton already carries guardrails: nominate-only candidates, keep-or-never-show-again veto, empty-not-invented data, read-only public sources, verify by reading back. 4. Pilot small; keep, merge, or close after a week.
 
+## Example: a flower means like, a footprint means dislike (try it once)
+
+Do not read all 72 first. Practise with play 47, in three steps:
+
+1. **Copy** the block below (or tap "Copy" on its card on the website).
+2. **Paste** it to your Muse and send. Change nothing, fill in nothing.
+3. **See the result**: a space with a flower and a footprint in its top bar — tap the flower for like, the footprint for dislike, no essay needed. Use it for 7 days, then keep it or never show it again.
+
+```text
+Build me a Muse space: "a flower means like, a footprint means dislike". Mechanism: a flower in the top bar means like, a footprint means dislike; no essay needed, like and dislike are clear at a glance. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+```
+
+The other 71 work the same way: pick the one that moves you, copy, paste, try 7 days. Website (searchable, one-tap copy): https://helix1998.github.io/muse-72-ways/
+
 ## 1. Everyday Companionship & Life Operating System
 
 ### 01. Life OS Dashboard
@@ -701,4 +715,3 @@ If these 72 ways gave you an aha moment, a small coffee keeps the beach open. Bu
 **Can I use it commercially?** No — MIT-NC (MIT-style, NonCommercial). See LICENSE.
 
 **How do I cite it?** See CITATION.cff.
-
