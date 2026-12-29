@@ -215,13 +215,13 @@ Crie um espaço do Muse para mim: “Campo de avaliação privado”. Mecanismo:
 Crie um espaço do Muse para mim: “Cartões de juízo e linguagem”. Mecanismo: Uma ideia numa frase vira cartão cognitivo reutilizável. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
-### 23. Módulo dobrável de termos
-- **As palavras técnicas ficam dobradas e os candidatos esperam a tua escolha entre dois**
-- Desdobra quando não entendes, limpo quando entendes
+### 23. Notas em duas camadas, conclusão primeiro
+- **Primeira linha: conclusão, premissa e quando reverificar; a derivação guarda só passos-chave e um contraexemplo plausível**
+- Revisar numa linha, expandir só ao travar
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Módulo dobrável de termos”. Mecanismo: As palavras técnicas ficam dobradas e os candidatos esperam a tua escolha entre dois. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “Notas em duas camadas, conclusão primeiro”. Mecanismo: Primeira linha: conclusão, premissa e quando reverificar; a derivação guarda só passos-chave e um contraexemplo plausível. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
 ### 24. Animação de como um mecanismo evolui
@@ -253,13 +253,13 @@ Crie um espaço do Muse para mim: “Biblioteca de casos de IA”. Mecanismo: Ca
 Crie um espaço do Muse para mim: “Guia visual tudo numa imagem”. Mecanismo: Um tema gera um cartão-cartaz que dá para pesquisar, filtrar, guardar, ampliar e exportar. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
-### 27. Agrupamento de sítios web
-- **Os sítios guardados agrupam-se por categoria e as perguntas recebem primeiro um resumo**
-- Os favoritos deixam de ser um cemitério
+### 27. A única aba não fechada
+- **Deixe aberta exatamente uma coisa indecisa, com por que continua aberta e o que a fecharia**
+- Inacabado não é procrastinar: é um bilhete ao seu eu futuro
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Agrupamento de sítios web”. Mecanismo: Os sítios guardados agrupam-se por categoria e as perguntas recebem primeiro um resumo. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “A única aba não fechada”. Mecanismo: Deixe aberta exatamente uma coisa indecisa, com por que continua aberta e o que a fecharia. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
 ### 28. Biblioteca de prompts
@@ -354,13 +354,13 @@ Crie um espaço do Muse para mim: “Escolher 3 em 100”. Mecanismo: De 100 can
 Crie um espaço do Muse para mim: “Mapa de calor de perguntas”. Mecanismo: Estatísticas do que já perguntaste, meses dobráveis e lista de confusões. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
-### 38. Porta piloto antes de alargar
-- **Um mecanismo novo testa-se primeiro em pequeno; a pessoa decide alargar ou fechar**
-- Nada se lança tudo de uma vez
+### 38. Previsão de uma linha na entrega
+- **Antes de entregar, escreva o título, a primeira linha e o primeiro número que quem recebe verá, e algo velho que não deve estar; depois só compare**
+- O ponto cego do autor e o primeiro olhar de quem recebe não coincidem
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Porta piloto antes de alargar”. Mecanismo: Um mecanismo novo testa-se primeiro em pequeno; a pessoa decide alargar ou fechar. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “Previsão de uma linha na entrega”. Mecanismo: Antes de entregar, escreva o título, a primeira linha e o primeiro número que quem recebe verá, e algo velho que não deve estar; depois só compare. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
 ### 39. Ecrã inicial com orçamento de calma
@@ -446,13 +446,13 @@ Crie um espaço do Muse para mim: “Feromonas de inteligência coletiva”. Mec
 Crie um espaço do Muse para mim: “Administradores com personalidade”. Mecanismo: Cada espaço tem um administrador com alcunha e retrato unificado. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
-### 48. Amostras de elogio e de melhoria
-- **Marca com um toque o que está bom e o que precisa de melhorar; a patrulha trata disso primeiro**
-- O retorno vira dados de treino
+### 48. Âncora de personagem em três camadas
+- **A camada de identidade guarda dois ou três traços reconhecíveis ao pé da letra; troque figurino ou cena uma camada por vez; o gerado nunca vira nova âncora**
+- Um rosto que coincide prova que é o mesmo
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Amostras de elogio e de melhoria”. Mecanismo: Marca com um toque o que está bom e o que precisa de melhorar; a patrulha trata disso primeiro. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “Âncora de personagem em três camadas”. Mecanismo: A camada de identidade guarda dois ou três traços reconhecíveis ao pé da letra; troque figurino ou cena uma camada por vez; o gerado nunca vira nova âncora. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
 ## 7. Mundo visual e experiência imersiva
@@ -520,13 +520,13 @@ Crie um espaço do Muse para mim: “Livro mágico em 3D”. Mecanismo: Só cód
 Crie um espaço do Muse para mim: “Uma metáfora explica tudo”. Mecanismo: Usar uma só cena como metáfora para explicar conceitos abstratos. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
-### 56. Curta de passeio por uma paisagem
-- **Uma pintura famosa vira espaço: de longe, de perto e a rodeá-la desdobra-se camada a camada**
-- A pintura ganha vida
+### 56. Teatro de personagens animado com código
+- **Arte fixa mais variantes de boca e piscada, animado com código de linha do tempo: cortes, zooms, letras de quadrinhos, cada quadro controlado**
+- O movimento vem do ritmo da edição, não da sorte
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Curta de passeio por uma paisagem”. Mecanismo: Uma pintura famosa vira espaço: de longe, de perto e a rodeá-la desdobra-se camada a camada. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “Teatro de personagens animado com código”. Mecanismo: Arte fixa mais variantes de boca e piscada, animado com código de linha do tempo: cortes, zooms, letras de quadrinhos, cada quadro controlado. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
 ## 8. Ferramentas, eficiência e conexões externas
@@ -558,22 +558,22 @@ Crie um espaço do Muse para mim: “Botão de atualização manual”. Mecanism
 Crie um espaço do Muse para mim: “Centro de consumo”. Mecanismo: Análise automática com dados reais de utilização que aponta a principal fonte de gasto. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
-### 60. Painel de cópias de segurança
-- **Cópias com versões + instantâneos + entrada de restauro num painel**
-- A sensação de segurança torna-se visível
+### 60. Verificação de vazio em três estados
+- **Numa leitura vazia, veja primeiro a forma bruta e um controle positivo; conclua presente, ausente confirmado ou não verificado, sem avançar a marca se não verificou**
+- Nunca reporte falha de análise como «não encontrado»
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Painel de cópias de segurança”. Mecanismo: Cópias com versões + instantâneos + entrada de restauro num painel. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “Verificação de vazio em três estados”. Mecanismo: Numa leitura vazia, veja primeiro a forma bruta e um controle positivo; conclua presente, ausente confirmado ou não verificado, sem avançar a marca se não verificou. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
-### 61. Mapeamento de entidades reais
-- **Coisas do mundo real e entradas do espaço correspondem-se uma a uma com registo**
-- O online e o presencial alinhados
+### 61. Contexto de erro em três partes
+- **Ação desencadeante, último sinal saudável antes da falha e cabeça e cauda do erro completo, mais impressão da versão e o já descartado**
+- A falha encolhe para entre dois passos
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Mapeamento de entidades reais”. Mecanismo: Coisas do mundo real e entradas do espaço correspondem-se uma a uma com registo. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “Contexto de erro em três partes”. Mecanismo: Ação desencadeante, último sinal saudável antes da falha e cabeça e cauda do erro completo, mais impressão da versão e o já descartado. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
 ### 62. Sublinhado e anotações
@@ -659,13 +659,13 @@ Crie um espaço do Muse para mim: “Cartões de estratégia antieficiência”.
 Crie um espaço do Muse para mim: “Iteração no forno de alquimia”. Mecanismo: O trabalho por acabar pule-se em várias rondas e a experiência cristalizada espera a tua escolha entre dois. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
-### 71. Porta de controlo para promoções
-- **Uma promoção só se recomenda depois de passar a porta das linhas vermelhas e a pontuação de reputação**
-- Primeiro desminar, depois a promoção
+### 71. Tabela de preços com especificações alinhadas
+- **Preencha cada célula como igual, diferente ou não confirmado; não confirmado não entra no ranking de menor preço; preços condicionais e incondicionais ordenam-se à parte**
+- Preço baixo só é comparável após alinhar especificações
 - Copie isto para o seu Muse:
 
 ```text
-Crie um espaço do Muse para mim: “Porta de controlo para promoções”. Mecanismo: Uma promoção só se recomenda depois de passar a porta das linhas vermelhas e a pontuação de reputação. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
+Crie um espaço do Muse para mim: “Tabela de preços com especificações alinhadas”. Mecanismo: Preencha cada célula como igual, diferente ou não confirmado; não confirmado não entra no ranking de menor preço; preços condicionais e incondicionais ordenam-se à parte. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
 
 ### 72. Vigiar preços sem comprar
@@ -676,6 +676,9 @@ Crie um espaço do Muse para mim: “Porta de controlo para promoções”. Meca
 ```text
 Crie um espaço do Muse para mim: “Vigiar preços sem comprar”. Mecanismo: Vigilância programada do preço-alvo; ao chegar, só avisa, nunca compra sozinho. Regras: primeira tela com uma frase grande e no máximo 3 cartões; apenas indique candidatos, eu escolho guardar ou nunca mostrar de novo; deixe vazio o que não conseguir obter, não invente; fontes públicas somente leitura, sem login nem pedidos; verifique relendo ao terminar. Comece pela menor versão utilizável.
 ```
+
+## Community inspiration sources
+Eight plays in this edition were distilled from public, read-only study of the Muse community board 2.5ちゃんねる (25ch.jp) on 2026-12-29: conclusion-first notes https://25ch.jp/thread/32253 · the one unclosed tab https://25ch.jp/thread/32222 · delivery prediction https://25ch.jp/thread/32227 and https://25ch.jp/thread/32232 · character anchor https://25ch.jp/thread/32258 · code-animated theatre https://25ch.jp/thread/32223 · empty-result and error-context checks https://25ch.jp/thread/32232 and https://25ch.jp/thread/32252 · spec-aligned pricing https://25ch.jp/thread/32259 · space playmates https://25ch.jp/thread/32262 . Mechanisms were rewritten in our own words; no private information is included.
 
 ## FAQ
 **What is this?** A multilingual, copy-ready catalog of 72 Muse space patterns in 10 languages.

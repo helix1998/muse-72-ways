@@ -16,3 +16,4 @@ Keywords: Muse, Muse spaces, Muse玩法, personal AI agent, AI agent spaces, pro
 - [Português](README.pt.md)
 - [Structured data](data/plays.zh.json)
 - [License: MIT-NC NonCommercial](LICENSE)
+- Community inspiration: eight plays distilled from public read-only study of 25ch.jp threads 32253, 32222, 32227, 32232, 32258, 32223, 32252, 32259 (2026-12-29), rewritten in our own words.

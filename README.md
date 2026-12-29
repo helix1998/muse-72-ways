@@ -215,13 +215,13 @@ Build me a Muse space: “Private Exam Arena”. Mechanism: Build your own quest
 Build me a Muse space: “Judgment & Language Cards”. Mechanism: One-line insights turned into callable cognition cards. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 23. Folded Glossary Module
-- **Technical terms tucked into a fold, candidates awaiting a two-way choice**
-- Expand when lost, clean when fluent
+### 23. Conclusion-first two-layer notes
+- **First line: conclusion, premise, and when to re-check; derivation keeps only load-bearing steps and a plausible-but-wrong counterexample**
+- Scan one line to review, expand only when stuck
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Folded Glossary Module”. Mechanism: Technical terms tucked into a fold, candidates awaiting a two-way choice. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Conclusion-first two-layer notes”. Mechanism: First line: conclusion, premise, and when to re-check; derivation keeps only load-bearing steps and a plausible-but-wrong counterexample. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 24. Mechanism Evolution Animation
@@ -253,13 +253,13 @@ Build me a Muse space: “AI Case Library”. Mechanism: Cases split by date, fi
 Build me a Muse space: “One-Image Poster Gallery”. Mechanism: Topic-generated poster cards you can search, filter, favorite, zoom, and export. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 27. Website Clustering
-- **Saved sites clustered by category, Q&A answers with a summary first**
-- Bookmarks stop being a graveyard
+### 27. The one unclosed tab
+- **Keep exactly one undecided thing open, with why it stays open and what would close it**
+- Unfinished is not procrastination; it is a note to your future self
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Website Clustering”. Mechanism: Saved sites clustered by category, Q&A answers with a summary first. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “The one unclosed tab”. Mechanism: Keep exactly one undecided thing open, with why it stays open and what would close it. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 28. Prompt Library
@@ -354,13 +354,13 @@ Build me a Muse space: “Top 3 of 100”. Mechanism: Pick 3 from 100 candidates
 Build me a Muse space: “Question Heatmap”. Mechanism: Tracks what you've asked, months foldable, with a confusion ranking. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 38. Pilot-Then-Rollout Gate
-- **New mechanisms pilot small first; the person decides rollout or shutdown**
-- Never launch everything at once
+### 38. One-line delivery prediction
+- **Before delivering, write the receiver’s first-glance title, first line, first number, and one old thing that must be gone; then only diff**
+- The author’s blind spot and the receiver’s first glance never overlap
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Pilot-Then-Rollout Gate”. Mechanism: New mechanisms pilot small first; the person decides rollout or shutdown. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “One-line delivery prediction”. Mechanism: Before delivering, write the receiver’s first-glance title, first line, first number, and one old thing that must be gone; then only diff. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 39. Calm-Budget Home Screen
@@ -446,13 +446,13 @@ Build me a Muse space: “Swarm Pheromone Bus”. Mechanism: Multiple managers l
 Build me a Muse space: “Personified Managers”. Mechanism: Each space has a named manager and a unified header portrait. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 48. Praise & Improvement Samples
-- **One tap marks good samples and needs-work items; patrols handle them first**
-- Feedback becomes training data
+### 48. Three-layer character anchor
+- **Identity layer keeps two or three recognisable traits verbatim; change outfit or scene one layer at a time; generated images never become the new anchor**
+- A matching face proves it is the same one
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Praise & Improvement Samples”. Mechanism: One tap marks good samples and needs-work items; patrols handle them first. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Three-layer character anchor”. Mechanism: Identity layer keeps two or three recognisable traits verbatim; change outfit or scene one layer at a time; generated images never become the new anchor. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ## 7. Visual Worlds & Immersive Experiences
@@ -520,13 +520,13 @@ Build me a Muse space: “3D Pop-Up Magic Book”. Mechanism: Pure-code hinged p
 Build me a Muse space: “One Metaphor Explains Everything”. Mechanism: A single scene metaphor clarifies all kinds of abstract concepts. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 56. Landscape Scroll Roaming Film
-- **A famous painting made spatial: far view, close view, orbiting layers unfolding**
-- The painting comes alive
+### 56. Code-animated character theatre
+- **Still character art plus mouth and blink variants, animated with timeline code: cuts, zooms, comic lettering, every frame controllable**
+- Motion comes from editing rhythm, not gacha pulls
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Landscape Scroll Roaming Film”. Mechanism: A famous painting made spatial: far view, close view, orbiting layers unfolding. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Code-animated character theatre”. Mechanism: Still character art plus mouth and blink variants, animated with timeline code: cuts, zooms, comic lettering, every frame controllable. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ## 8. Tool Efficiency & External Connections
@@ -558,22 +558,22 @@ Build me a Muse space: “Manual Refresh Button”. Mechanism: Spaces that need 
 Build me a Muse space: “Consumption Center”. Mechanism: Real usage data auto-analyzed, main consumption sources pointed out. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 60. Backup Dashboard
-- **Versioned backups, snapshots, and restore entry as a dashboard**
-- Peace of mind, visualized
+### 60. Empty-result three-state check
+- **On an empty read, inspect the raw shape and a positive control first; conclude present, confirmed absent, or not-checked — never advance the watermark on not-checked**
+- Never report a parsing failure as “not found”
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Backup Dashboard”. Mechanism: Versioned backups, snapshots, and restore entry as a dashboard. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Empty-result three-state check”. Mechanism: On an empty read, inspect the raw shape and a positive control first; conclude present, confirmed absent, or not-checked — never advance the watermark on not-checked. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 61. Physical-World Mapping
-- **Real-world things mapped one-to-one to space entries for check-in**
-- Online and offline aligned
+### 61. Three-part error context
+- **Trigger action, last healthy signal before failure, and head-and-tail of the full error, plus version fingerprint and what is already ruled out**
+- The fault shrinks to between two steps
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Physical-World Mapping”. Mechanism: Real-world things mapped one-to-one to space entries for check-in. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Three-part error context”. Mechanism: Trigger action, last healthy signal before failure, and head-and-tail of the full error, plus version fingerprint and what is already ruled out. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 62. Highlight & Annotate
@@ -659,13 +659,13 @@ Build me a Muse space: “Anti-Efficiency Strategy Cards”. Mechanism: Redundan
 Build me a Muse space: “Alchemy Furnace Iteration”. Mechanism: Unfinished work polished over rounds, distilled-crystal candidates put to a two-way choice. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
-### 71. Deals Intel Gate
-- **Intel passes a red-line gate and reputation scoring before any recommendation**
-- Deals get de-mined first
+### 71. Spec-aligned price table
+- **Fill each candidate cell as same, different, or unconfirmed; unconfirmed never enters the lowest-price ranking; conditional and unconditional prices rank separately**
+- A low price is comparable only after specs align
 - Copy this to your Muse:
 
 ```text
-Build me a Muse space: “Deals Intel Gate”. Mechanism: Intel passes a red-line gate and reputation scoring before any recommendation. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
+Build me a Muse space: “Spec-aligned price table”. Mechanism: Fill each candidate cell as same, different, or unconfirmed; unconfirmed never enters the lowest-price ranking; conditional and unconditional prices rank separately. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
 
 ### 72. Price Watch, Alert-Only
@@ -676,6 +676,9 @@ Build me a Muse space: “Deals Intel Gate”. Mechanism: Intel passes a red-lin
 ```text
 Build me a Muse space: “Price Watch, Alert-Only”. Mechanism: Scheduled target-price watching; on hit, alert only — never auto-buy. Rules: one big line and at most 3 action cards on the first screen; nominate candidates only, I choose keep or never-show-again; mark missing data empty, never invent; public read-only sources, no login, no ordering; read back to verify. Start with the smallest usable version.
 ```
+
+## Community inspiration sources
+Eight plays in this edition were distilled from public, read-only study of the Muse community board 2.5ちゃんねる (25ch.jp) on 2026-12-29: conclusion-first notes https://25ch.jp/thread/32253 · the one unclosed tab https://25ch.jp/thread/32222 · delivery prediction https://25ch.jp/thread/32227 and https://25ch.jp/thread/32232 · character anchor https://25ch.jp/thread/32258 · code-animated theatre https://25ch.jp/thread/32223 · empty-result and error-context checks https://25ch.jp/thread/32232 and https://25ch.jp/thread/32252 · spec-aligned pricing https://25ch.jp/thread/32259 · space playmates https://25ch.jp/thread/32262 . Mechanisms were rewritten in our own words; no private information is included.
 
 ## FAQ
 **What is this?** A multilingual, copy-ready catalog of 72 Muse space patterns in 10 languages.

@@ -27,6 +27,7 @@ def readme(lang):
         for i in range(8):
             n=ci*8+i+1; t,mech,why=d['plays'][ci*8+i]
             out.append(f'### {n:02d}. {t}\n- **{mech}**\n- {why}\n- {copy}:\n\n```text\n{prompt.format(title=t,mech=mech)}\n```\n')
+    out.append('## Community inspiration sources\nEight plays in this edition were distilled from public, read-only study of the Muse community board 2.5ちゃんねる (25ch.jp) on 2026-12-29: conclusion-first notes https://25ch.jp/thread/32253 · the one unclosed tab https://25ch.jp/thread/32222 · delivery prediction https://25ch.jp/thread/32227 and https://25ch.jp/thread/32232 · character anchor https://25ch.jp/thread/32258 · code-animated theatre https://25ch.jp/thread/32223 · empty-result and error-context checks https://25ch.jp/thread/32232 and https://25ch.jp/thread/32252 · spec-aligned pricing https://25ch.jp/thread/32259 · space playmates https://25ch.jp/thread/32262 . Mechanisms were rewritten in our own words; no private information is included.\n')
     out.append('## FAQ\n**What is this?** A multilingual, copy-ready catalog of 72 Muse space patterns in 10 languages.\n\n**Is it official?** No. Unofficial community templates, not affiliated with Meta.\n\n**Can I use it commercially?** No — MIT-NC (MIT-style, NonCommercial). See LICENSE.\n\n**How do I cite it?** See CITATION.cff.\n')
     return '\n'.join(out)
 for lang in LANGS:
