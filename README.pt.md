@@ -698,7 +698,9 @@ If these 72 ways gave you an aha moment, a small coffee keeps the beach open. Bu
 
 **Is it official?** No. Unofficial community templates, not affiliated with Meta.
 
-**Can I use it commercially?** No — MIT-NC (MIT-style, NonCommercial). See LICENSE.
+**Can I use it commercially?** Not by default — MIT-NC (MIT-style, NonCommercial). Want to use it commercially? Contact the author for a commercial licence: [open a 商用授权 issue](https://github.com/helix1998/muse-72-ways/issues/new?title=%5B%E5%95%86%E7%94%A8%E6%8E%88%E6%9D%83%5D) (say what you want to build, where it will be sold/used, and the scale). See LICENSE.
+
+**可以商用吗？** 默认不可以——MIT-NC（非商业）。想商用可以联系作者谈授权：[点这里留言](https://github.com/helix1998/muse-72-ways/issues/new?title=%5B%E5%95%86%E7%94%A8%E6%8E%88%E6%9D%83%5D)，写清想做什么、用在哪、规模多大。
 
 **How do I cite it?** See CITATION.cff.
 

@@ -25,6 +25,6 @@ body{margin:0;font-family:system-ui,sans-serif;background:#fff8ec;color:#14313f}
 <details><summary>我不会写代码，能用吗？</summary><p>能。每种玩法都写成一句话，点复制、粘给你的 Muse 就行。</p></details>
 <details><summary>72条要全部装上吗？</summary><p>不要。先玩一条，试7天，只留真用上的。少而精，不累。</p></details>
 <details><summary>这是官方的吗？</summary><p>不是。非官方社区玩法集，属于沙滩皮肤体系。</p></details>
-<details><summary>可以商用吗？</summary><p>个人免费使用；商用需要另外授权，见仓库 LICENSE。</p></details></section></main>
+<details><summary>可以商用吗？</summary><p>个人免费使用；商用需要另外授权。想商用可以联系作者谈：<a href="https://github.com/helix1998/muse-72-ways/issues/new?title=%5B%E5%95%86%E7%94%A8%E6%8E%88%E6%9D%83%5D">点这里留言（商用授权）</a>，写清想做什么、用在哪、规模多大。见仓库 LICENSE。</p></details></section></main>
 <script>function copyText(t,b){function done(){b.textContent='已复制，去粘贴给 Muse'}function fallback(){let ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){b.textContent='复制失败，长按选中文字复制'}ta.remove()}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done).catch(fallback)}else fallback()}function filter(){let q=document.getElementById('q').value.trim();let n=0;document.querySelectorAll('.card').forEach(c=>{let show=!q||c.dataset.text.includes(q);c.style.display=show?'':'none';if(show)n++});document.getElementById('count').textContent=q?('找到 '+n+' 条'):'共72条'}function copyPlay(b){copyText(b.dataset.prompt,b)}function copyExample(b){copyText(document.getElementById('example-prompt').textContent,b)}</script>
 </body></html>
