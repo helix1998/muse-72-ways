@@ -702,6 +702,3 @@ If these 72 ways gave you an aha moment, a small coffee keeps the beach open. Bu
 
 **How do I cite it?** See CITATION.cff.
 
-Fan support kit / 粉丝应援包: [SUPPORT-KIT.md](SUPPORT-KIT.md) — H72-01…H72-72, one-tap copy.
-
-<!-- helix1998 -->
